@@ -6,6 +6,7 @@ export default function Footer() {
   const year = new Date().getFullYear()
   return (
     <footer className={styles.footer}>
+      <a href="#" className={styles.toTop}>Back to top ↑</a>
       <div className={styles.footerInner}>
         <div className={styles.fl}>
           <Image src="/logo.png" alt="WFA Global" width={32} height={32} />
