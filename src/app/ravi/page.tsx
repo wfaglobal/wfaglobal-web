@@ -22,8 +22,8 @@ export const metadata: Metadata = {
 }
 
 const facts = [
-  { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance and risk management' },
-  { big: 'UBS · AIG', small: 'Former Senior Managing Director, specializing in quantitative methodologies, risk management and applied AI' },
+  { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance, risk management and applied AI' },
+  { big: 'UBS · AIG', small: 'Former Senior Managing Director, specializing in quantitative methodologies' },
   { big: 'Incubator', small: 'of AI-enabled platforms in finance, governance and knowledge' },
   { big: 'Three books', small: 'on AI governance, finance and leadership' },
 ]
@@ -44,7 +44,7 @@ const career = [
   {
     when: 'Earlier',
     role: 'Senior Managing Director',
-    org: 'UBS and AIG · Quantitative methodologies, risk management and applied AI',
+    org: 'UBS and AIG · Quantitative methodologies',
     text: 'Led quantitative strategies, analytics, risk management and investment platforms in highly regulated environments, across equity, fixed income, commodity and alternative portfolios and ETF-based strategies for multi-billion-dollar institutional portfolios.',
   },
   {
