@@ -19,3 +19,6 @@ body {
   flex-direction: column;
 }
 main { flex: 1; }
+
+/* Never let anything push the page sideways on phones */
+html, body { overflow-x: hidden; }

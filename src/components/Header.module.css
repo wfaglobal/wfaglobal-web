@@ -26,3 +26,10 @@
   .mobileLink:hover { color: #fff; }
   .mobileActive { padding: 1rem 1.5rem; font-size: 0.95rem; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.07); letter-spacing: 0.04em; font-weight: 500; border-left: 3px solid var(--blue); }
 }
+
+@media (max-width: 380px) {
+  .navInner { padding: 0.9rem 1rem; }
+  .logoBlock { gap: 0.75rem; }
+  .logoName { font-size: 1.45rem; }
+  .logoImg { width: 44px !important; height: 44px !important; }
+}

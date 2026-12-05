@@ -10,4 +10,5 @@
 @media (max-width: 768px) {
   .footerInner { flex-direction: column; text-align: center; gap: 1rem; }
   .fr { justify-content: center; }
+  .fr a { padding: 0.6rem 0.25rem; }
 }
