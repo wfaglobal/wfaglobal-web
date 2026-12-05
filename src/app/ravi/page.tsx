@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 }
 
 const facts = [
-  { big: '30+ years', small: 'in quantitative finance, risk and investment platforms' },
+  { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance and risk' },
   { big: 'UBS · AIG', small: 'Former Senior Managing Director' },
   { big: 'Incubator', small: 'of AI-enabled platforms in finance, governance and knowledge' },
   { big: 'Three books', small: 'on AI governance, finance and leadership' },
@@ -45,7 +45,7 @@ const career = [
     when: 'Earlier',
     role: 'Senior Managing Director',
     org: 'UBS and AIG',
-    text: 'Led risk management, analytics and investment-platform functions in highly regulated environments, applying quantitative methods to equity and commodity portfolios, including ETF-based strategies for large institutional portfolios.',
+    text: 'Led quantitative strategies, analytics, risk management and investment platforms in highly regulated environments, across equity and commodity portfolios and ETF-based strategies for multi-billion-dollar institutional portfolios.',
   },
   {
     when: 'Earlier',
@@ -79,7 +79,7 @@ const ventures = [
   {
     name: 'SutraGrid',
     tag: 'Knowledge platform and publisher',
-    text: 'Ancient wisdom for action under uncertainty: ask the Bhagavad Gita a question, compose verse in classical metres, and read The Entrepreneur’s Journey, which SutraGrid publishes.',
+    text: 'Ancient wisdom for managing action under uncertainty: ask the Bhagavad Gita a question, compose verse in classical metres, and read The Entrepreneur’s Journey, which SutraGrid publishes.',
     link: 'https://sutragrid.ai',
     label: 'sutragrid.ai',
   },
@@ -245,7 +245,7 @@ export default function Ravi() {
                 <p>
                   As Managing Partner of WFA Global Investments, he manages alternative investments across public and
                   private markets and incubates AI-enabled platforms, among them QuantFrame, KnowGence and SutraGrid. He
-                  was also an early personal investor in ideaForge, now publicly listed.
+                  also personally seed-funded ideaForge, now publicly listed, and remains a shareholder.
                 </p>
                 <p>
                   He coined Bounded Agency in AI systems, a framework for deciding where autonomous action may be
@@ -312,8 +312,8 @@ export default function Ravi() {
               ))}
             </div>
             <p className={styles.writeText}>
-              Before WFA Global, Ravi was personally an early investor in ideaForge, the Indian drone maker that is now
-              publicly listed.
+              Ravi also personally seed-funded ideaForge, the Indian drone maker now publicly listed, and continues to
+              support its innovation as a shareholder.
             </p>
           </div>
         </section>
@@ -410,7 +410,7 @@ export default function Ravi() {
                 </a>
               </div>
               <div>
-                <h3 className={styles.paperTheme}>On SutraGrid · Ancient wisdom for action under uncertainty</h3>
+                <h3 className={styles.paperTheme}>On SutraGrid · Ancient wisdom for managing action under uncertainty</h3>
                 <p className={styles.writeText}>
                   Readings that take a real company or a working life through the eighteen stages of{' '}
                   <em>The Entrepreneur’s Journey</em>, with more published regularly.
