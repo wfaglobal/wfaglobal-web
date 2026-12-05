@@ -519,7 +519,7 @@ export default function Ravi() {
             <p className={styles.links}>
               <a href="https://www.linkedin.com/in/rbhagavatula" target="_blank" rel="noopener noreferrer">LinkedIn</a>
               <a href="https://ravisbhagavatula.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
-              <a href="https://sutragrid.ai" target="_blank" rel="noopener noreferrer">SutraGrid</a>
+              <a href="https://www.sutragrid.ai/yatras" target="_blank" rel="noopener noreferrer">SutraGrid</a>
               <a href="mailto:ravi@wfaglobal.com">ravi@wfaglobal.com</a>
             </p>
           </div>
