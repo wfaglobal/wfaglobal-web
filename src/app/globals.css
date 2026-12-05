@@ -22,3 +22,4 @@ main { flex: 1; }
 
 /* Never let anything push the page sideways on phones */
 html, body { overflow-x: hidden; }
+@supports (overflow: clip) { html, body { overflow-x: clip; } }
