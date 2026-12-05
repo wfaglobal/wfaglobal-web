@@ -28,7 +28,7 @@ const facts = [
   { big: 'Three books', small: 'on AI governance, finance and leadership' },
 ]
 
-const career = [
+const career: { when: string; role: string; org: string; link?: string; text: string }[] = [
   {
     when: 'Today',
     role: 'Managing Partner',
@@ -174,9 +174,9 @@ const paperGroups = [
   },
 ]
 
-const education = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
-  { what: 'Integrated B.S.–M.S. in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
+const education: { what: string; where: string; link?: string; sub?: string; note?: string }[] = [
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center (a joint collaboration of the University of Pittsburgh and Carnegie Mellon University)', note: 'Computational and statistical physics in the department led by the 1982 Nobel laureate in Physics, working on spatially extended dynamical systems with postdoctoral researchers and senior faculty' },
+  { what: 'Integrated BS and MS in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
   { what: 'CFA charterholder', where: 'CFA Institute' },
@@ -196,7 +196,7 @@ export default function Ravi() {
               <p className={styles.heroLead}>
                 Investor, builder and author, working where quantitative finance, artificial intelligence and human
                 agency meet. Three decades of building risk and investment platforms for global institutions, in recent
-                years applied to incubating AI-enabled platforms and to how people keep control of them.
+                years applied to incubating AI-enabled platforms and to how people keep control of agentic AI systems.
               </p>
               <div className={styles.ctas}>
                 <a href="#background" className={styles.btnPrimary}>Background</a>
@@ -278,7 +278,15 @@ export default function Ravi() {
                   <span className={styles.tlWhen}>{c.when}</span>
                   <div>
                     <h3 className={styles.tlRole}>{c.role}</h3>
-                    <p className={styles.tlOrg}>{c.org}</p>
+                    <p className={styles.tlOrg}>
+                      {c.link ? (
+                        <a href={c.link} target="_blank" rel="noopener noreferrer" className={styles.orgLink}>
+                          {c.org}
+                        </a>
+                      ) : (
+                        c.org
+                      )}
+                    </p>
                     <p className={styles.tlText}>{c.text}</p>
                   </div>
                 </li>
@@ -493,7 +501,19 @@ export default function Ravi() {
               {education.map((e) => (
                 <li key={e.what} className={styles.eduItem}>
                   <h3 className={styles.tlRole}>{e.what}</h3>
-                  <p className={styles.tlOrg}>{e.where}</p>
+                  <p className={styles.tlOrg}>
+                    {e.link ? (
+                      <>
+                        The Ohio State University and{' '}
+                        <a href={e.link} target="_blank" rel="noopener noreferrer" className={styles.orgLink}>
+                          Pittsburgh Supercomputing Center
+                        </a>
+                      </>
+                    ) : (
+                      e.where
+                    )}
+                  </p>
+                  {e.sub && <p className={styles.tlText}>{e.sub}</p>}
                   {e.note && <p className={styles.tlText}>{e.note}</p>}
                 </li>
               ))}

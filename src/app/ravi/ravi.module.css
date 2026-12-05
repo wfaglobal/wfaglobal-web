@@ -149,3 +149,57 @@
 .heroName { font-family: 'Source Serif 4', serif; font-weight: 400; color: var(--navy); font-size: clamp(1.9rem, 3.9vw, 2.9rem); line-height: 1.15; margin-bottom: 1.5rem; white-space: nowrap; }
 @media (max-width: 900px) { .heroName { white-space: normal; } }
 .cover { aspect-ratio: 2 / 3; object-fit: cover; }
+
+/* ---- Phone: keep things tight ---- */
+.links { flex-wrap: wrap; row-gap: 0.6rem; }
+@media (max-width: 600px) {
+  .hero { padding: 2rem 0 2.25rem; }
+  .heroGrid { gap: 1.25rem; }
+  .heroPhoto { width: 110px; height: 110px; box-shadow: 0 0 0 4px #fff, 0 0 0 5px var(--border); }
+  .eyebrow { font-size: 0.65rem; letter-spacing: 0.12em; margin-bottom: 0.5rem; }
+  .heroName { font-size: 1.5rem; margin-bottom: 1rem; }
+  .heroLead { font-size: 1rem; line-height: 1.6; }
+  .ctas { gap: 0.5rem; margin-top: 1.4rem; }
+  .btnPrimary, .btnGhost { min-height: 40px; padding: 0 0.9rem; font-size: 0.68rem; letter-spacing: 0.06em; }
+  .facts { gap: 1.1rem 1rem; margin-top: 2rem; padding-top: 1.5rem; }
+  .factBig { font-size: 1.25rem; }
+  .factSmall { font-size: 0.8rem; line-height: 1.4; }
+  .section, .contact { padding: 2.25rem 0; }
+  .h2 { font-size: 1.5rem; }
+  .sectionLead { font-size: 0.95rem; line-height: 1.6; }
+  .split { gap: 1rem; }
+  .splitBody p { font-size: 0.98rem; line-height: 1.7; margin-bottom: 0.85rem; }
+  .bioBox { margin-top: 1.75rem; padding: 1.25rem 1.1rem; }
+  .bioText { font-size: 1rem; line-height: 1.65; }
+  .timeline { margin-top: 1.25rem; }
+  .tlItem { padding: 1rem 0; gap: 0.25rem; }
+  .tlRole { font-size: 1.15rem; }
+  .tlOrg { font-size: 0.9rem; }
+  .tlText { font-size: 0.92rem; line-height: 1.6; }
+  .ventureGrid, .principles { gap: 0.85rem; margin-top: 1.5rem; }
+  .venture, .principle { padding: 1.1rem 1.1rem; }
+  .ventureName { font-size: 1.3rem; }
+  .ventureText { font-size: 0.92rem; line-height: 1.6; }
+  .pNum { font-size: 1.4rem; margin-bottom: 0.5rem; }
+  .principle h3 { font-size: 1.15rem; }
+  .motto { margin-top: 1.75rem; font-size: 1.15rem; }
+  .bookGrid { gap: 2.25rem; margin-top: 1.75rem; }
+  .cover { max-width: 200px; margin-bottom: 1rem; }
+  .bookTitle { font-size: 1.25rem; }
+  .bookText { font-size: 0.92rem; line-height: 1.6; }
+  .writeGrid { gap: 2rem; margin-top: 1.25rem; }
+  .articleRow { grid-template-columns: 4.2rem minmax(0, 1fr); gap: 0.6rem; padding: 0.75rem 0; }
+  .articleLink { font-size: 1rem; }
+  .paperGroup { margin-top: 1.75rem; }
+  .paperRow { padding: 0.85rem 0; }
+  .paperTitle { font-size: 1.05rem; }
+  .paperSub { font-size: 0.85rem; }
+  .eduList { margin: 1rem 0 1.5rem; }
+  .eduItem { padding: 0.9rem 0; }
+  .links { gap: 0.6rem 1.1rem; }
+  .links a { font-size: 0.9rem; }
+  .contactList { line-height: 1.8; font-size: 0.9rem; }
+}
+
+.orgLink { color: inherit; text-decoration: none; border-bottom: 1px solid var(--blue); }
+.orgLink:hover { color: var(--blue); }
