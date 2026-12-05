@@ -205,3 +205,8 @@
 .orgLink:hover { color: var(--blue); }
 .eduList { list-style: none; }
 .eduCol { list-style: none; }
+
+.eduP1, .eduM1, .eduP2, .eduM2 { min-width: 0; }
+@media (max-width: 900px) {
+  .eduP1 { order: 1; } .eduP2 { order: 2; } .eduM1 { order: 3; } .eduM2 { order: 4; }
+}

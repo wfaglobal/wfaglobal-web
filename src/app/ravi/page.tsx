@@ -497,10 +497,16 @@ export default function Ravi() {
           <div className={styles.wrap}>
             <p className={styles.eyebrow}>Education and credentials</p>
             <h2 className={styles.h2}>Physics, finance and management</h2>
+            {/* Two rows: PhD beside Wharton and TRIUM, IIT beside CFA, so the dividers line up across columns */}
             <div className={styles.eduList}>
-              {[education.filter((e) => e.side === 'physics'), education.filter((e) => e.side === 'management')].map((col, i) => (
-                <ul key={i} className={styles.eduCol}>
-                  {col.map((e) => (
+              {[
+                { cls: styles.eduP1, items: [education[0]] },
+                { cls: styles.eduM1, items: [education[2], education[3]] },
+                { cls: styles.eduP2, items: [education[1]] },
+                { cls: styles.eduM2, items: [education[4]] },
+              ].map((cell, i) => (
+                <ul key={i} className={`${styles.eduCol} ${cell.cls}`}>
+                  {cell.items.map((e) => (
                     <li key={e.what} className={styles.eduItem}>
                       <h3 className={styles.tlRole}>{e.what}</h3>
                       <p className={styles.tlOrg}>{e.where}</p>
