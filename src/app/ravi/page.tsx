@@ -175,7 +175,7 @@ const paperGroups = [
 ]
 
 const education: { what: string; where: string; note?: string; side: 'physics' | 'management' }[] = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center (a joint collaboration of the University of Pittsburgh and Carnegie Mellon University)', note: 'Computational and statistical physics in the department led by the 1982 Nobel laureate in Physics, working on spatially extended dynamical systems with postdoctoral researchers and senior faculty across institutions, and with research organizations such as IBM T. J. Watson Research Center and Wolfram Research', side: 'physics' },
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University · Pittsburgh Supercomputing Center (University of Pittsburgh and Carnegie Mellon University)', note: 'Spatially extended dynamical systems, in the department led by the 1982 Nobel laureate in Physics. Worked with researchers and faculty across institutions, and with IBM T. J. Watson Research Center and Wolfram Research.', side: 'physics' },
   { what: 'Integrated BS and MS in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award', side: 'physics' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow', side: 'management' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris', side: 'management' },
