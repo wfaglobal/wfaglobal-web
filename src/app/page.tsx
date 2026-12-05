@@ -13,7 +13,7 @@ export default function Home() {
           <div className={styles.bodyText}>
             <p>Our investment philosophy is anchored in three core pillars—<strong>Wisdom, Foresight, and Action</strong>. These principles guide how we identify, evaluate, and support opportunities across a rapidly evolving global investment landscape.</p>
             <blockquote className={styles.pullQuote}>
-              <p>We approach alternative investing with an entrepreneurial mindset, systematically constructing diversified multi-asset strategies that span both public and private capital markets.</p>
+              <p>We approach alternative investing with an entrepreneurial mindset, systematically constructing diversified multi-asset strategies that span both public and private markets.</p>
             </blockquote>
             <p>In public markets, we apply systematic quantitative strategies across equities, fixed income, commodities, digital assets, and volatility.</p>
             <p>In private markets, our investment thesis centers on fostering innovation and original thinking by incubating and supporting visionary early-stage startups, both within WFA Global and alongside founders, shaping the next generation of intelligent systems and technology platforms.</p>
