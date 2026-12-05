@@ -239,7 +239,7 @@ export default async function Ravi() {
               <h1 className={styles.heroName}>Ravi S. Bhagavatula, PhD, CFA</h1>
               <p className={styles.heroLead}>
                 Investor, builder and author working where quantitative finance, artificial intelligence and human
-                agency meet. Drawing on decades of institutional investment, risk management and scientific research,
+                agency meet. Drawing on decades of institutional investment, risk management, model governance and scientific research,
                 he invests in and incubates technology ventures and explores a fundamental question: how can rapidly
                 evolving agentic AI systems expand human capability without diminishing human accountability?
               </p>
