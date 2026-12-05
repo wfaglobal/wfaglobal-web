@@ -45,13 +45,13 @@ const career = [
     when: 'Earlier',
     role: 'Senior Managing Director',
     org: 'UBS and AIG',
-    text: 'Led quantitative strategies, analytics, risk management and investment platforms in highly regulated environments, across equity and commodity portfolios and ETF-based strategies for multi-billion-dollar institutional portfolios.',
+    text: 'Led quantitative strategies, analytics, risk management and investment platforms in highly regulated environments, across equity, fixed income, commodity and alternative portfolios and ETF-based strategies for multi-billion-dollar institutional portfolios.',
   },
   {
     when: 'Earlier',
-    role: 'Derivatives research',
-    org: 'Morgan Stanley and Sun Life (TMG)',
-    text: 'Quantitative derivatives research alongside postdoctoral work in computational finance.',
+    role: 'Derivatives research and financial engineering',
+    org: 'Sun Life (TMG) and Morgan Stanley',
+    text: 'Quantitative derivatives research and financial engineering, alongside postdoctoral work in computational finance.',
   },
   {
     when: 'Research',
@@ -175,7 +175,7 @@ const paperGroups = [
 ]
 
 const education = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department led by Nobel laureate Kenneth G. Wilson, working with his postdoctoral researchers' },
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
   { what: 'Integrated B.S.–M.S. in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
