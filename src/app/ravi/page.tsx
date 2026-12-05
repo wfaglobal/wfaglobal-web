@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 }
 
 const facts = [
-  { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance and risk' },
+  { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance and risk management' },
   { big: 'UBS · AIG', small: 'Former Senior Managing Director' },
   { big: 'Incubator', small: 'of AI-enabled platforms in finance, governance and knowledge' },
   { big: 'Three books', small: 'on AI governance, finance and leadership' },
@@ -195,8 +195,8 @@ export default function Ravi() {
               <h1 className={styles.heroName}>Ravi S. Bhagavatula, PhD, CFA</h1>
               <p className={styles.heroLead}>
                 Investor, builder and author, working where quantitative finance, artificial intelligence and human
-                agency meet. Three decades of building risk and investment platforms for global institutions, now
-                applied to incubating AI-enabled platforms and to how people keep control of them.
+                agency meet. Three decades of building risk and investment platforms for global institutions, in recent
+                years applied to incubating AI-enabled platforms and to how people keep control of them.
               </p>
               <div className={styles.ctas}>
                 <a href="#background" className={styles.btnPrimary}>Background</a>
@@ -416,6 +416,17 @@ export default function Ravi() {
                   <em>The Entrepreneur’s Journey</em>, with more published regularly.
                 </p>
                 <ul className={styles.paperList}>
+                  <li className={styles.articleRow}>
+                    <span className={styles.paperDate}>Reading</span>
+                    <a
+                      href="https://sutragrid.ai/yatras/anthropic-in-eighteen-stages"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.articleLink}
+                    >
+                      Anthropic in eighteen stages
+                    </a>
+                  </li>
                   <li className={styles.articleRow}>
                     <span className={styles.paperDate}>Reading</span>
                     <a
