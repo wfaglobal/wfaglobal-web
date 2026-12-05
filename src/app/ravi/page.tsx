@@ -25,7 +25,7 @@ const facts = [
   { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance, risk management and applied AI' },
   { big: 'UBS · AIG', small: 'Former Senior Managing Director, specializing in quantitative methodologies' },
   { big: 'Incubator', small: 'of AI-enabled platforms in finance, governance and knowledge' },
-  { big: 'Three books', small: 'on AI governance, finance and leadership' },
+  { big: 'Three books', small: 'on AI governance, finance and entrepreneurship' },
 ]
 
 const career: { when: string; role: string; org: string; link?: string; text: string }[] = [
