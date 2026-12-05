@@ -20,7 +20,7 @@ export default function Home() {
             <blockquote className={styles.pullQuote}>
               <p>Through selective co-investments in frontier technologies and the application of systematic quantitative strategies—including AI, fintech, deeptech, quantum computing, cybersecurity, and sustainability—we aim to catalyze sustainable growth, build resilience, and generate long-term value across market cycles.</p>
             </blockquote>
-            <p>Technology should serve human wellbeing; accountability cannot be delegated to AI.</p>
+            <p>Technology should serve human wellbeing and sustainability; accountability cannot be delegated to AI.</p>
           </div>
         </div>
         <HexGrid />
