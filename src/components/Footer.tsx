@@ -16,7 +16,7 @@ export default function Footer() {
         </div>
         <nav className={styles.fr}>
           <Link href="/">Home</Link>
-          <Link href="/legal">Legal</Link>
+          <Link href="/terms">Terms</Link>
           <Link href="/privacy">Privacy</Link>
         </nav>
       </div>
