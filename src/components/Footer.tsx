@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import styles from './Footer.module.css'
 
 export default function Footer() {
@@ -13,7 +14,11 @@ export default function Footer() {
         <div className={styles.fd}>
           The content provided on this website is for informational purposes only and does not constitute investment advice, a solicitation, or a recommendation to buy or sell any securities. © {year} WFA Global®
         </div>
-        <div className={styles.fr}>WFA Global Investments</div>
+        <nav className={styles.fr}>
+          <Link href="/">Home</Link>
+          <Link href="/terms">Terms</Link>
+          <Link href="/privacy">Privacy</Link>
+        </nav>
       </div>
     </footer>
   )
