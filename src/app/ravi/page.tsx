@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://wfaglobal.com'),
   title: 'Ravi S. Bhagavatula, PhD, CFA — Investor, Builder, Author',
   description:
-    'Managing Partner of WFA Global Investments. Three decades in quantitative finance, former Senior Managing Director at UBS and AIG, incubator of QuantFrame, KnowGence and SutraGrid, and author of Bounded Agency.',
+    'Managing Partner of WFA Global Investments. Three decades in quantitative finance, former Senior Managing Director at UBS and AIG, incubator of AI-enabled platforms, and author of Bounded Agency.',
   openGraph: {
     title: 'Ravi S. Bhagavatula, PhD, CFA',
     description:
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const facts = [
   { big: '30+ years', small: 'in quantitative finance, risk and investment platforms' },
   { big: 'UBS · AIG', small: 'Former Senior Managing Director' },
-  { big: 'Incubator', small: 'of QuantFrame, KnowGence, SutraGrid and MechInfer' },
+  { big: 'Incubator', small: 'of AI-enabled platforms in finance, governance and knowledge' },
   { big: 'Three books', small: 'on AI governance, finance and leadership' },
 ]
 
@@ -32,14 +32,14 @@ const career = [
   {
     when: 'Today',
     role: 'Managing Partner',
-    org: 'WFA Global Investments, New York',
+    org: 'WFA Global Investments',
     text: 'Manages alternative investments across public and private markets: systematic, multi-asset and ETF strategies, and early-stage technology ventures. Incubates AI-enabled decision platforms.',
   },
   {
     when: 'Today',
     role: 'Founder',
-    org: 'QuantFrame, KnowGence, SutraGrid',
-    text: 'Builds the companies WFA Global incubates: a wealth-technology platform, an AI-governance diagnostic, and a knowledge platform grounded in the Bhagavad Gita.',
+    org: 'QuantFrame, KnowGence, SutraGrid and other ventures',
+    text: 'Builds the companies WFA Global incubates: a wealth-technology platform, an AI-governance diagnostic, a knowledge platform grounded in the Bhagavad Gita, and more in development.',
   },
   {
     when: 'Earlier',
@@ -50,14 +50,14 @@ const career = [
   {
     when: 'Earlier',
     role: 'Derivatives research',
-    org: 'Morgan Stanley',
+    org: 'Morgan Stanley and Sun Life (TMG)',
     text: 'Quantitative derivatives research alongside postdoctoral work in computational finance.',
   },
   {
     when: 'Research',
-    role: 'Postdoctoral researcher, computational finance',
-    org: 'Pittsburgh Supercomputing Center · Carnegie Mellon University',
-    text: 'Part of the inaugural computational-finance cohort, applying computational and statistical physics to financial systems.',
+    role: 'PhD and postdoctoral research in physics',
+    org: 'The Ohio State University · Pittsburgh Supercomputing Center',
+    text: 'Computational and statistical physics, the foundation he later carried into financial markets, risk and quantitative modelling.',
   },
 ]
 
@@ -90,11 +90,6 @@ const ventures = [
     link: 'https://mechinfer.com',
     label: 'mechinfer.com',
   },
-  {
-    name: 'ideaForge and Nexus',
-    tag: 'Early investments',
-    text: 'An early investor in technology ventures including ideaForge, the Indian drone maker that is now publicly listed, and Nexus.',
-  },
 ]
 
 const books = [
@@ -102,9 +97,9 @@ const books = [
     role: 'The framework',
     title: 'Bounded Agency',
     subtitle: 'Who Is in Control in the Age of AI?',
-    cover: '/books/bounded-agency.jpg',
+    cover: '/books/bounded-agency-cover.jpg',
     w: 372,
-    h: 496,
+    h: 558,
     alt: 'Cover of Bounded Agency by Ravi S. Bhagavatula',
     text: 'How do we govern what we cannot see or slow down? The book introduces the Bounded Agency Limit and, through the archetypes TARZ (bounded by design) and VIKKY (unbounded), traces the silent migration of authority from people to systems.',
     link: 'https://readerdepot.com/books/bounded-agency/',
@@ -180,7 +175,7 @@ const paperGroups = [
 ]
 
 const education = [
-  { what: 'PhD in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department of Nobel laureate Kenneth G. Wilson' },
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department led by Nobel laureate Kenneth G. Wilson, working with his postdoctoral researchers' },
   { what: 'Integrated B.S.–M.S. in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
@@ -196,8 +191,8 @@ export default function Ravi() {
         <section className={styles.hero}>
           <div className={`${styles.wrap} ${styles.heroGrid}`}>
             <div>
-              <p className={styles.eyebrow}>Managing Partner · WFA Global Investments · New York</p>
-              <h1 className={styles.heroTitle}>Ravi S. Bhagavatula, PhD, CFA</h1>
+              <p className={styles.eyebrow}>Managing Partner · WFA Global Investments</p>
+              <h1 className={styles.heroName}>Ravi S. Bhagavatula, PhD, CFA</h1>
               <p className={styles.heroLead}>
                 Investor, builder and author, working where quantitative finance, artificial intelligence and human
                 agency meet. Three decades of building risk and investment platforms for global institutions, now
@@ -250,7 +245,7 @@ export default function Ravi() {
                 <p>
                   As Managing Partner of WFA Global Investments, he manages alternative investments across public and
                   private markets and incubates AI-enabled platforms, among them QuantFrame, KnowGence and SutraGrid. He
-                  has been an early investor in technology ventures including ideaForge, now publicly listed, and Nexus.
+                  was also an early personal investor in ideaForge, now publicly listed.
                 </p>
                 <p>
                   He coined Bounded Agency in AI systems, a framework for deciding where autonomous action may be
@@ -261,9 +256,9 @@ export default function Ravi() {
             </div>
 
             <div className={styles.bioBox}>
-              <p className={styles.eyebrow}>Short bio, for introductions and event programmes</p>
+              <p className={styles.eyebrow}>Short bio, for introductions</p>
               <p className={styles.bioText}>
-                Ravi S. Bhagavatula, PhD, CFA, is Managing Partner of WFA Global Investments in New York and a former
+                Ravi S. Bhagavatula, PhD, CFA, is Managing Partner of WFA Global Investments and a former
                 Senior Managing Director at UBS and AIG. A theoretical physicist by training, he invests across public
                 and private markets, incubates AI-enabled platforms including QuantFrame and KnowGence, and is the
                 author of <em>Bounded Agency: Who Is in Control in the Age of AI?</em>
@@ -299,7 +294,8 @@ export default function Ravi() {
             <h2 className={styles.h2}>Built and backed through WFA Global</h2>
             <p className={styles.sectionLead}>
               WFA Global is a research-driven investment firm that invests in public and private markets and incubates
-              technology companies, with deep roots in the Indo-US corridor.
+              technology companies, with deep roots in the Indo-US corridor. A selection of its incubations, with more in
+              development:
             </p>
             <div className={styles.ventureGrid}>
               {ventures.map((v) => (
@@ -315,6 +311,10 @@ export default function Ravi() {
                 </article>
               ))}
             </div>
+            <p className={styles.writeText}>
+              Before WFA Global, Ravi was personally an early investor in ideaForge, the Indian drone maker that is now
+              publicly listed.
+            </p>
           </div>
         </section>
 
@@ -357,7 +357,7 @@ export default function Ravi() {
             <p className={styles.eyebrow}>Books</p>
             <h2 className={styles.h2}>One argument across three books</h2>
             <p className={styles.sectionLead}>
-              The framework, its application to financial institutions, and the human discipline of responsible action
+              AI governance is much more than policies and PDFs. It has to be designed. The framework, its application to financial institutions, and the human discipline of responsible action
               that sits underneath both.
             </p>
             <div className={styles.bookGrid}>
@@ -507,11 +507,11 @@ export default function Ravi() {
                 speaking, send a note and I’ll reply personally.
               </p>
               <ul className={styles.contactList}>
-                <li>Partnerships and white-label platforms</li>
+                <li>Partnerships</li>
                 <li>Investment and co-investment</li>
                 <li>Board and executive advisory on AI governance</li>
                 <li>Research collaboration</li>
-                <li>Speaking, book events and bulk orders</li>
+                <li>Speaking, events and book orders</li>
               </ul>
             </div>
             <div className={styles.formCard}>
@@ -523,7 +523,7 @@ export default function Ravi() {
                   'Investment or co-investment',
                   'Board or executive advisory',
                   'Research collaboration',
-                  'Speaking, book events and bulk orders',
+                  'Speaking, events and book orders',
                 ]}
                 fallbackEmail="ravi@wfaglobal.com"
               />
