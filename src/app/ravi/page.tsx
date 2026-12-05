@@ -28,7 +28,7 @@ const facts = [
   { big: 'Three books', small: 'on AI governance, finance and leadership' },
 ]
 
-const career = [
+const career: { when: string; role: string; org: string; link?: string; text: string }[] = [
   {
     when: 'Today',
     role: 'Managing Partner',
@@ -56,8 +56,9 @@ const career = [
   {
     when: 'Research',
     role: 'Postdoctoral researcher, computational finance',
-    org: 'Pittsburgh Supercomputing Center · Carnegie Mellon University',
-    text: 'Part of the inaugural computational-finance cohort, applying computational and statistical physics to financial systems.',
+    org: 'Pittsburgh Supercomputing Center',
+    link: 'https://www.psc.edu',
+    text: 'A joint collaboration of Carnegie Mellon University and the University of Pittsburgh. Part of the inaugural computational-finance cohort, applying computational and statistical physics to financial systems.',
   },
 ]
 
@@ -174,8 +175,8 @@ const paperGroups = [
   },
 ]
 
-const education = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University, University of Pittsburgh and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
+const education: { what: string; where: string; link?: string; sub?: string; note?: string }[] = [
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', link: 'https://www.psc.edu', sub: 'A joint collaboration of Carnegie Mellon University and the University of Pittsburgh', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
   { what: 'Integrated B.S.–M.S. in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
@@ -278,7 +279,15 @@ export default function Ravi() {
                   <span className={styles.tlWhen}>{c.when}</span>
                   <div>
                     <h3 className={styles.tlRole}>{c.role}</h3>
-                    <p className={styles.tlOrg}>{c.org}</p>
+                    <p className={styles.tlOrg}>
+                      {c.link ? (
+                        <a href={c.link} target="_blank" rel="noopener noreferrer" className={styles.orgLink}>
+                          {c.org}
+                        </a>
+                      ) : (
+                        c.org
+                      )}
+                    </p>
                     <p className={styles.tlText}>{c.text}</p>
                   </div>
                 </li>
@@ -493,7 +502,19 @@ export default function Ravi() {
               {education.map((e) => (
                 <li key={e.what} className={styles.eduItem}>
                   <h3 className={styles.tlRole}>{e.what}</h3>
-                  <p className={styles.tlOrg}>{e.where}</p>
+                  <p className={styles.tlOrg}>
+                    {e.link ? (
+                      <>
+                        The Ohio State University and{' '}
+                        <a href={e.link} target="_blank" rel="noopener noreferrer" className={styles.orgLink}>
+                          Pittsburgh Supercomputing Center
+                        </a>
+                      </>
+                    ) : (
+                      e.where
+                    )}
+                  </p>
+                  {e.sub && <p className={styles.tlText}>{e.sub}</p>}
                   {e.note && <p className={styles.tlText}>{e.note}</p>}
                 </li>
               ))}
