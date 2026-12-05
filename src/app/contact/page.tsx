@@ -16,6 +16,7 @@ export default function Contact() {
               <div className={styles.ci}>
                 <h4>Connecticut</h4>
                 <p>15 River Road<br />Wilton, CT 06897</p>
+                <p style={{ marginTop: '1rem' }}>8 Wright Street<br />Westport, CT 06880</p>
               </div>
               <div className={styles.ci}>
                 <h4>New York</h4>
