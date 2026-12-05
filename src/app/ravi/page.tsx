@@ -130,7 +130,7 @@ const books = [
 
 const principles = [
   { n: '01', title: 'Authority Boundary', text: 'Explicit limits on what the system may decide, enforced in the system.' },
-  { n: '02', title: 'Intervention Right', text: 'Protected override: a human can act before the outcome is fixed.' },
+  { n: '02', title: 'Intervention Rights', text: 'Protected override: a human can act before the outcome is fixed.' },
   { n: '03', title: 'Tempo Matching', text: 'Governance that works at execution speed, not committee pace.' },
   { n: '04', title: 'Reauthorization Cycle', text: 'Authority expires and must be renewed, so it cannot drift.' },
   { n: '05', title: 'Safe Mode & Rollback', text: 'Degraded states between full operation and shutdown, with a way back.' },
@@ -530,7 +530,7 @@ export default function Ravi() {
           <div className={`${styles.wrap} ${styles.contactGrid}`}>
             <div>
               <p className={styles.eyebrowLight}>Get in touch</p>
-              <h2 className={styles.h2Light}>Let’s talk</h2>
+              <h2 className={styles.h2Light}>Contact</h2>
               <p className={styles.contactLead}>
                 For partnerships, investment conversations, board and executive advisory, research collaboration or
                 speaking, send a note and I’ll reply personally.
