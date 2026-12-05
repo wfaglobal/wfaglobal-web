@@ -55,9 +55,9 @@ const career = [
   },
   {
     when: 'Research',
-    role: 'PhD and postdoctoral research in physics',
-    org: 'The Ohio State University · Pittsburgh Supercomputing Center',
-    text: 'Computational and statistical physics, the foundation he later carried into financial markets, risk and quantitative modelling.',
+    role: 'Postdoctoral researcher, computational finance',
+    org: 'Pittsburgh Supercomputing Center · Carnegie Mellon University',
+    text: 'Part of the inaugural computational-finance cohort, applying computational and statistical physics to financial systems.',
   },
 ]
 
