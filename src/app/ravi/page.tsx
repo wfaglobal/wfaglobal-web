@@ -56,9 +56,8 @@ const career: { when: string; role: string; org: string; link?: string; text: st
   {
     when: 'Research',
     role: 'Postdoctoral researcher, computational finance',
-    org: 'Pittsburgh Supercomputing Center',
-    link: 'https://www.psc.edu',
-    text: 'A joint collaboration of Carnegie Mellon University and the University of Pittsburgh. Part of the inaugural computational-finance cohort, applying computational and statistical physics to financial systems.',
+    org: 'Pittsburgh Supercomputing Center · Carnegie Mellon University',
+    text: 'Part of the inaugural computational-finance cohort, applying computational and statistical physics to financial systems.',
   },
 ]
 
@@ -176,7 +175,7 @@ const paperGroups = [
 ]
 
 const education: { what: string; where: string; link?: string; sub?: string; note?: string }[] = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', link: 'https://www.psc.edu', sub: 'A joint collaboration of Carnegie Mellon University and the University of Pittsburgh', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center (a joint collaboration of the University of Pittsburgh and Carnegie Mellon University)', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
   { what: 'Integrated B.S.–M.S. in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
