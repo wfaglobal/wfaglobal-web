@@ -12,7 +12,7 @@ export default function Footer() {
           <span>WFA Global Investments</span>
         </div>
         <div className={styles.fd}>
-          The content provided on this website is for informational purposes only and does not constitute investment advice, a solicitation, or a recommendation to buy or sell any securities. © {year} WFA Global®
+          The content provided on this website is for informational purposes only and does not constitute investment advice, a solicitation, or a recommendation to buy or sell any securities. <span style={{ whiteSpace: "nowrap" }}>© {year} WFA Global®</span>
         </div>
         <nav className={styles.fr}>
           <Link href="/">Home</Link>
