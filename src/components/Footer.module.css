@@ -1,5 +1,6 @@
 .footer { background: var(--navy); border-top: 10px solid var(--blue); padding: 1.5rem 2.5rem; }
 .footerInner { max-width: 900px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 2rem; }
+.toTop { display: none; }
 .fl { display: flex; align-items: center; gap: 0.65rem; }
 .fl img { opacity: 0.9; }
 .fl span { font-size: 0.8rem; font-weight: 500; color: rgba(255,255,255,0.85); letter-spacing: 0.08em; }
@@ -10,5 +11,6 @@
 @media (max-width: 768px) {
   .footerInner { flex-direction: column; text-align: center; gap: 1rem; }
   .fr { justify-content: center; }
+  .toTop { display: block; text-align: center; color: #fff; font-size: 0.85rem; letter-spacing: 0.04em; text-decoration: none; padding: 0.25rem 0 1.25rem; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.12); }
   .fr a { padding: 0.6rem 0.25rem; }
 }
