@@ -533,7 +533,7 @@ export default function Ravi() {
               <h2 className={styles.h2Light}>Contact</h2>
               <p className={styles.contactLead}>
                 For partnerships, investment conversations, board and executive advisory, research collaboration or
-                speaking, send a note and I’ll reply personally.
+                speaking, please get in touch.
               </p>
               <ul className={styles.contactList}>
                 <li>Partnerships</li>
