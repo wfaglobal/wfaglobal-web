@@ -249,9 +249,9 @@ export default function Ravi() {
                   also personally seed-funded ideaForge, now publicly listed, and remains a shareholder.
                 </p>
                 <p>
-                  He coined Bounded Agency in AI systems, a framework for deciding where autonomous action may be
-                  permitted and where human responsibility must hold, and develops it through three books, a series of
-                  research papers and his writing on Substack.
+                  He coined the concept of Bounded Agency for AI Systems, a framework for defining where autonomous
+                  action may be permitted and where human responsibility must hold, and continues to develop it through
+                  three books, a series of research papers and his writing on Substack.
                 </p>
               </div>
             </div>
