@@ -10,3 +10,5 @@
   .contactGrid { grid-template-columns: 1fr; }
   .bodyWrap { padding: 2rem 1.25rem 5rem; }
 }
+
+@media (max-width: 768px) { .ci h4 { font-size: 0.72rem; } }

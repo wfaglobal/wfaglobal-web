@@ -7,3 +7,9 @@ textarea.cf { height: 105px; resize: vertical; }
 .btn:hover { opacity: 0.85; }
 .btn:disabled { opacity: 0.6; cursor: not-allowed; }
 .error { font-size: 0.8rem; color: #c00; margin-top: 0.75rem; }
+
+/* 16px inputs stop iPhones zooming in when a field is tapped */
+@media (max-width: 768px) {
+  .cf { font-size: 16px; }
+  .lbl { font-size: 0.75rem; }
+}
