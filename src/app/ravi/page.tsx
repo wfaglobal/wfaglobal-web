@@ -194,10 +194,11 @@ export default function Ravi() {
               <p className={styles.eyebrow}>Managing Partner · WFA Global Investments</p>
               <h1 className={styles.heroName}>Ravi S. Bhagavatula, PhD, CFA</h1>
               <p className={styles.heroLead}>
-                Investor, builder and author, working where quantitative finance, artificial intelligence and human
-                agency meet. A long career building investment and risk platforms for global institutions informs the
-                incubation of AI-enabled platforms, and the question of how people keep evolving agentic AI systems under
-                control.
+                Investor, builder and author, working at the intersection of quantitative finance, artificial
+                intelligence and human agency. Drawing on decades of institutional investment, risk management and
+                scientific research, he invests in and incubates technology ventures, and focuses on a challenging
+                question: how can increasingly autonomous systems expand human capability without diminishing human
+                accountability?
               </p>
               <div className={styles.ctas}>
                 <a href="#background" className={styles.btnPrimary}>Background</a>
