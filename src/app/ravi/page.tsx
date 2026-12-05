@@ -195,9 +195,9 @@ export default function Ravi() {
               <h1 className={styles.heroName}>Ravi S. Bhagavatula, PhD, CFA</h1>
               <p className={styles.heroLead}>
                 Investor, builder and author, working where quantitative finance, artificial intelligence and human
-                agency meet. Three decades of building investment and risk platforms for global institutions. In recent
-                years, that experience has gone into incubating AI-enabled platforms and into how people keep control of
-                evolving agentic AI systems.
+                agency meet. A long career building investment and risk platforms for global institutions informs the
+                incubation of AI-enabled platforms, and the question of how people keep control of evolving agentic AI
+                systems.
               </p>
               <div className={styles.ctas}>
                 <a href="#background" className={styles.btnPrimary}>Background</a>
