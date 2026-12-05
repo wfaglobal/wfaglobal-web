@@ -65,7 +65,7 @@ const ventures = [
   {
     name: 'QuantFrame',
     tag: 'Wealth technology · incubated by WFA Global',
-    text: 'Partner-branded wealth platforms: Q-Alts for family offices and funds, Q-Client and Q-Estate for families, and the QuantFrame Platform for advisers, all calculated by one private engine. Powers UttaraGlobal in India.',
+    text: 'Partner-branded platforms for wealth advisory, OCIO, alternative investment management and angel investment groups: Q-Alts for family offices, funds and angel groups, Q-Client and Q-Estate for families, and the QuantFrame Platform for advisers, all calculated by one private engine. Powers UttaraGlobal in India.',
     link: 'https://quantframe.com',
     label: 'quantframe.com',
   },
@@ -138,12 +138,12 @@ const principles = [
 ]
 
 const substack = [
+  { date: 'Dec 2026', title: 'The Man Who Knew Where His Edge Was', slug: 'the-man-who-knew-where-his-edge-was' },
+  { date: 'Nov 2026', title: 'When AI Proves What Humans Couldn’t: Verification Is Not the Same as Control', slug: 'when-ai-proves-the-unprovable-verification' },
+  { date: 'Nov 2026', title: 'When the Cloud Goes Down, Who Is in Control?', slug: 'when-the-cloud-goes-down-who-is-in' },
+  { date: 'Nov 2026', title: 'Governing the Frontier', slug: 'governing-the-frontier' },
+  { date: 'Oct 2026', title: 'Trust AI to Help, Keep the Authority to Decide', slug: 'trust-ai-to-help-keep-the-authority' },
   { date: 'Oct 2026', title: 'When AI Agents Expand Their Own Authority', slug: 'when-ai-agents-expand-their-own-authority' },
-  { date: 'Sep 2026', title: 'Are We Becoming Accountable Spectators?', slug: 'are-we-becoming-accountable-spectators' },
-  { date: 'Sep 2026', title: 'Pacing the AI Frontier Is Not Enough', slug: 'pacing-the-ai-frontier-is-not-enough' },
-  { date: 'Aug 2026', title: 'Investing in Deep Science', slug: 'investing-in-deep-science' },
-  { date: 'Jul 2026', title: 'Human Liberty and Bounded Agency in the Age of AI', slug: 'human-liberty-and-bounded-agency' },
-  { date: 'Apr 2026', title: 'When Agentic Workflows Meet Fiduciary Obligation', slug: 'when-agentic-workflows-meet-fiduciary' },
 ]
 
 // SSRN working papers, grouped by theme, newest first. URL: https://ssrn.com/abstract=<id>
@@ -439,6 +439,17 @@ export default function Ravi() {
                   <li className={styles.articleRow}>
                     <span className={styles.paperDate}>Reading</span>
                     <a
+                      href="https://sutragrid.ai/yatras/warren-buffett-in-eighteen-stages"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.articleLink}
+                    >
+                      Warren Buffett in eighteen stages
+                    </a>
+                  </li>
+                  <li className={styles.articleRow}>
+                    <span className={styles.paperDate}>Reading</span>
+                    <a
                       href="https://sutragrid.ai/yatras/google-in-eighteen-stages"
                       target="_blank"
                       rel="noopener noreferrer"
@@ -462,8 +473,8 @@ export default function Ravi() {
             <p className={styles.eyebrow}>Research</p>
             <h2 className={styles.h2}>Selected research</h2>
             <p className={styles.sectionLead}>
-              Working papers on SSRN, building on earlier peer-reviewed physics research published in journals
-              including <em>Physical Review Letters</em> and <em>Physical Review</em>.
+              Working papers on SSRN and the ŚlokaSutra composition method, building on earlier peer-reviewed physics
+              research published in journals including <em>Physical Review Letters</em> and <em>Physical Review</em>.
             </p>
             {paperGroups.map((g) => (
               <div key={g.theme} className={styles.paperGroup}>
@@ -490,6 +501,31 @@ export default function Ravi() {
                 </ul>
               </div>
             ))}
+            <div className={styles.paperGroup}>
+              <h3 className={styles.paperTheme}>Computational Poetics</h3>
+              <ul className={styles.paperList}>
+                <li className={styles.paperRow}>
+                  <span className={styles.paperDate}>Method</span>
+                  <span className={styles.paperText}>
+                    <span className={styles.paperTitle}>ŚlokaSutra</span>
+                    <span className={styles.paperSub}>
+                      A seven-step method for composing verse in classical metres, from theme and tone to a metre-first
+                      draft, grammatical correction and verification. Developed for Sanskrit, and applicable to poetic
+                      composition in other languages.
+                    </span>
+                  </span>
+                  <a
+                    href="https://sutragrid.ai/modules/slokasutra"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.paperLink}
+                    aria-label="ŚlokaSutra on SutraGrid"
+                  >
+                    On SutraGrid →
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
         </section>
 
