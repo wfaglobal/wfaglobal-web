@@ -175,7 +175,7 @@ const paperGroups = [
 ]
 
 const education = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University, University of Pittsburgh and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department led by the 1982 Nobel laureate in Physics, working with his postdoctoral researchers and senior faculty' },
   { what: 'Integrated B.S.–M.S. in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
