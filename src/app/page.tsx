@@ -15,10 +15,12 @@ export default function Home() {
             <blockquote className={styles.pullQuote}>
               <p>We approach alternative investing with an entrepreneurial mindset, systematically constructing diversified multi-asset strategies that span both public and private capital markets.</p>
             </blockquote>
-            <p>In private markets, our investment thesis centers on fostering innovation and original thinking by incubating and supporting visionary early-stage startups shaping the next generation of intelligent systems and technology platforms.</p>
+            <p>In public markets, we apply systematic quantitative strategies across equities, fixed income, commodities, digital assets, and volatility.</p>
+            <p>In private markets, our investment thesis centers on fostering innovation and original thinking by incubating and supporting visionary early-stage startups, both within WFA Global and alongside founders, shaping the next generation of intelligent systems and technology platforms.</p>
             <blockquote className={styles.pullQuote}>
-              <p>Through selective co-investments in frontier technologies and the application of systematic quantitative strategies—including AI, fintech, deeptech, quantum computing, cybersecurity, and the circular economy—we aim to catalyze sustainable growth, build resilience, and generate long-term value across market cycles.</p>
+              <p>Through selective co-investments in frontier technologies and the application of systematic quantitative strategies—including AI, fintech, deeptech, quantum computing, cybersecurity, and sustainability—we aim to catalyze sustainable growth, build resilience, and generate long-term value across market cycles.</p>
             </blockquote>
+            <p>Technology should serve human wellbeing; accountability cannot be delegated to AI.</p>
           </div>
         </div>
         <HexGrid />
