@@ -174,12 +174,12 @@ const paperGroups = [
   },
 ]
 
-const education: { what: string; where: string; link?: string; sub?: string; note?: string }[] = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center (a joint collaboration of the University of Pittsburgh and Carnegie Mellon University)', note: 'Computational and statistical physics in the department led by the 1982 Nobel laureate in Physics, working on spatially extended dynamical systems with postdoctoral researchers and senior faculty across institutions, and with research organizations such as IBM T. J. Watson Research Center and Wolfram Research' },
-  { what: 'Integrated BS and MS in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
-  { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
-  { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
-  { what: 'CFA charterholder', where: 'CFA Institute' },
+const education: { what: string; where: string; note?: string; side: 'physics' | 'management' }[] = [
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center (a joint collaboration of the University of Pittsburgh and Carnegie Mellon University)', note: 'Computational and statistical physics in the department led by the 1982 Nobel laureate in Physics, working on spatially extended dynamical systems with postdoctoral researchers and senior faculty across institutions, and with research organizations such as IBM T. J. Watson Research Center and Wolfram Research', side: 'physics' },
+  { what: 'Integrated BS and MS in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award', side: 'physics' },
+  { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow', side: 'management' },
+  { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris', side: 'management' },
+  { what: 'CFA charterholder', where: 'CFA Institute', side: 'management' },
 ]
 
 export default function Ravi() {
@@ -497,27 +497,19 @@ export default function Ravi() {
           <div className={styles.wrap}>
             <p className={styles.eyebrow}>Education and credentials</p>
             <h2 className={styles.h2}>Physics, finance and management</h2>
-            <ul className={styles.eduList}>
-              {education.map((e) => (
-                <li key={e.what} className={styles.eduItem}>
-                  <h3 className={styles.tlRole}>{e.what}</h3>
-                  <p className={styles.tlOrg}>
-                    {e.link ? (
-                      <>
-                        The Ohio State University and{' '}
-                        <a href={e.link} target="_blank" rel="noopener noreferrer" className={styles.orgLink}>
-                          Pittsburgh Supercomputing Center
-                        </a>
-                      </>
-                    ) : (
-                      e.where
-                    )}
-                  </p>
-                  {e.sub && <p className={styles.tlText}>{e.sub}</p>}
-                  {e.note && <p className={styles.tlText}>{e.note}</p>}
-                </li>
+            <div className={styles.eduList}>
+              {[education.filter((e) => e.side === 'physics'), education.filter((e) => e.side === 'management')].map((col, i) => (
+                <ul key={i} className={styles.eduCol}>
+                  {col.map((e) => (
+                    <li key={e.what} className={styles.eduItem}>
+                      <h3 className={styles.tlRole}>{e.what}</h3>
+                      <p className={styles.tlOrg}>{e.where}</p>
+                      {e.note && <p className={styles.tlText}>{e.note}</p>}
+                    </li>
+                  ))}
+                </ul>
               ))}
-            </ul>
+            </div>
             <p className={styles.links}>
               <a href="https://www.linkedin.com/in/rbhagavatula" target="_blank" rel="noopener noreferrer">LinkedIn</a>
               <a href="https://ravisbhagavatula.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
