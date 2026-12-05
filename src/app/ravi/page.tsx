@@ -85,8 +85,8 @@ const ventures = [
   },
   {
     name: 'MechInfer',
-    tag: 'Mechanism-informed inference',
-    text: 'Independent evidence assessment for drug development, using models of the process that generated the data, fitted by Bayesian inference.',
+    tag: 'Mechanism-informed inference · drug development and more',
+    text: 'Inference models built on the process that generated the data, fitted by Bayesian inference. First applied to independent evidence assessment for drug development, with further applications to follow.',
     link: 'https://mechinfer.com',
     label: 'mechinfer.com',
   },
