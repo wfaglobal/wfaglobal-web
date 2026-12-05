@@ -1,22 +1,22 @@
 .bodyWrap { max-width: 900px; margin: 0 auto; padding: 3.5rem 2.5rem 2rem; }
 .heading { font-family: 'Source Serif 4', serif; font-size: 2.2rem; font-weight: 400; color: var(--navy); margin-bottom: 1.75rem; line-height: 1.2; }
-.bodyText p { font-size: 1.15rem; color: var(--text-mid); line-height: 1.95; margin: 0 0 1.25rem; }
+.bodyText p { font-size: 1.22rem; color: var(--text-mid); line-height: 1.95; margin: 0 0 1.25rem; }
 .bodyText p:last-child { margin-bottom: 0; }
-.pullQuote { border-left: 3px solid var(--blue); background: var(--navy); margin: 1.25rem 0; padding: 1.25rem 1.5rem; }
-.pullQuote p { font-family: 'Source Serif 4', serif; font-style: italic; font-size: 1.1rem; color: rgba(255,255,255,0.88); line-height: 1.8; margin: 0; }
+.pullQuote { background: var(--navy); margin: 1.25rem 0; padding: 1.25rem 1.5rem; }
+.pullQuote p { font-family: 'Source Serif 4', serif; font-style: italic; font-size: 1.18rem; color: rgba(255,255,255,0.88); line-height: 1.8; margin: 0; }
 
 @media (max-width: 768px) {
   .bodyWrap { padding: 2rem 1.25rem; }
   .heading { font-size: 1.5rem; line-height: 1.25; }
-  .bodyText p { font-size: 0.95rem; line-height: 1.65; }
+  .bodyText p { font-size: 1.03rem; line-height: 1.65; }
   .pullQuote { margin: 1rem 0; }
-  .pullQuote p { font-size: 0.95rem; }
+  .pullQuote p { font-size: 1.02rem; }
 }
 
 @media (max-width: 480px) {
   .bodyWrap { padding: 1.5rem 1rem; }
   .heading { font-size: 1.35rem; }
-  .bodyText p { font-size: 0.92rem; line-height: 1.6; }
+  .bodyText p { font-size: 1rem; line-height: 1.6; }
   .pullQuote { padding: 1rem 1.25rem; }
-  .pullQuote p { font-size: 0.9rem; }
+  .pullQuote p { font-size: 0.98rem; }
 }
