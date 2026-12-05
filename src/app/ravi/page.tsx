@@ -196,7 +196,7 @@ export default function Ravi() {
               <p className={styles.heroLead}>
                 Investor, builder and author, working where quantitative finance, artificial intelligence and human
                 agency meet. Three decades of building risk and investment platforms for global institutions, in recent
-                years applied to incubating AI-enabled platforms and to how people keep control of agentic AI systems.
+                years applied to incubating AI-enabled platforms and to how people keep control of evolving agentic AI systems.
               </p>
               <div className={styles.ctas}>
                 <a href="#background" className={styles.btnPrimary}>Background</a>
