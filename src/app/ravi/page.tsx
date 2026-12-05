@@ -7,18 +7,95 @@ import styles from './ravi.module.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://wfaglobal.com'),
-  title: 'Ravi S. Bhagavatula — Bounded Agency & Books',
+  title: 'Ravi S. Bhagavatula, PhD, CFA — Investor, Builder, Author',
   description:
-    'AI governance is much more than policies and PDFs. Books by Ravi S. Bhagavatula, PhD, CFA: Bounded Agency, AI in Finance, and The Entrepreneur’s Journey.',
+    'Managing Partner of WFA Global Investments. Three decades in quantitative finance, former Senior Managing Director at UBS and AIG, incubator of QuantFrame, KnowGence and SutraGrid, and author of Bounded Agency.',
   openGraph: {
-    title: 'Ravi S. Bhagavatula — Bounded Agency & Books',
-    description: 'Are you in control of your AI? AI governance is much more than policies and PDFs.',
+    title: 'Ravi S. Bhagavatula, PhD, CFA',
+    description:
+      'Investor, builder and author: quantitative finance, incubation of AI-enabled platforms, and Bounded Agency in AI systems.',
     url: 'https://wfaglobal.com/ravi',
-    images: ['/books/bounded-agency.jpg'],
+    images: ['/books/ravi-headshot.jpg'],
   },
-  // Unlisted page: reachable only by direct link (e.g. LinkedIn), not via site navigation or search engines.
+  // Unlisted page: reachable only by direct link (LinkedIn, email, decks), not via site navigation or search engines.
   robots: { index: false, follow: false },
 }
+
+const facts = [
+  { big: '30+ years', small: 'in quantitative finance, risk and investment platforms' },
+  { big: 'UBS · AIG', small: 'Former Senior Managing Director' },
+  { big: 'Incubator', small: 'of QuantFrame, KnowGence, SutraGrid and MechInfer' },
+  { big: 'Three books', small: 'on AI governance, finance and leadership' },
+]
+
+const career = [
+  {
+    when: 'Today',
+    role: 'Managing Partner',
+    org: 'WFA Global Investments, New York',
+    text: 'Manages alternative investments across public and private markets: systematic, multi-asset and ETF strategies, and early-stage technology ventures. Incubates AI-enabled decision platforms.',
+  },
+  {
+    when: 'Today',
+    role: 'Founder',
+    org: 'QuantFrame, KnowGence, SutraGrid',
+    text: 'Builds the companies WFA Global incubates: a wealth-technology platform, an AI-governance diagnostic, and a knowledge platform grounded in the Bhagavad Gita.',
+  },
+  {
+    when: 'Earlier',
+    role: 'Senior Managing Director',
+    org: 'UBS and AIG',
+    text: 'Led risk management, analytics and investment-platform functions in highly regulated environments, applying quantitative methods to equity and commodity portfolios, including ETF-based strategies for large institutional portfolios.',
+  },
+  {
+    when: 'Earlier',
+    role: 'Derivatives research',
+    org: 'Morgan Stanley',
+    text: 'Quantitative derivatives research alongside postdoctoral work in computational finance.',
+  },
+  {
+    when: 'Research',
+    role: 'Postdoctoral researcher, computational finance',
+    org: 'Pittsburgh Supercomputing Center · Carnegie Mellon University',
+    text: 'Part of the inaugural computational-finance cohort, applying computational and statistical physics to financial systems.',
+  },
+]
+
+const ventures = [
+  {
+    name: 'QuantFrame',
+    tag: 'Wealth technology · incubated by WFA Global',
+    text: 'Partner-branded wealth platforms: Q-Alts for family offices and funds, Q-Client and Q-Estate for families, and the QuantFrame Platform for advisers, all calculated by one private engine. Powers UttaraGlobal in India.',
+    link: 'https://quantframe.com',
+    label: 'quantframe.com',
+  },
+  {
+    name: 'KnowGence',
+    tag: 'AI governance · incubated by WFA Global',
+    text: 'Puts Bounded Agency into practice: the BAL Score diagnostic for how much authority institutions delegate to AI, with research carried by the KnowGence Research Foundation.',
+    link: 'https://knowgence.com',
+    label: 'knowgence.com',
+  },
+  {
+    name: 'SutraGrid',
+    tag: 'Knowledge platform and publisher',
+    text: 'Ancient wisdom for action under uncertainty: ask the Bhagavad Gita a question, compose verse in classical metres, and read The Entrepreneur’s Journey, which SutraGrid publishes.',
+    link: 'https://sutragrid.ai',
+    label: 'sutragrid.ai',
+  },
+  {
+    name: 'MechInfer',
+    tag: 'Mechanism-informed inference',
+    text: 'Independent evidence assessment for drug development, using models of the process that generated the data, fitted by Bayesian inference.',
+    link: 'https://mechinfer.com',
+    label: 'mechinfer.com',
+  },
+  {
+    name: 'ideaForge and Nexus',
+    tag: 'Early investments',
+    text: 'An early investor in technology ventures including ideaForge, the Indian drone maker that is now publicly listed, and Nexus.',
+  },
+]
 
 const books = [
   {
@@ -29,7 +106,7 @@ const books = [
     w: 372,
     h: 496,
     alt: 'Cover of Bounded Agency by Ravi S. Bhagavatula',
-    text: 'How do we govern what we cannot see or slow down? The book introduces the Bounded Agency Limit and, through the archetypes TARZ (bounded by design) and VIKKY (unbounded), traces the silent migration of authority from people to systems. Build TARZ or drift toward VIKKY.',
+    text: 'How do we govern what we cannot see or slow down? The book introduces the Bounded Agency Limit and, through the archetypes TARZ (bounded by design) and VIKKY (unbounded), traces the silent migration of authority from people to systems.',
     link: 'https://readerdepot.com/books/bounded-agency/',
   },
   {
@@ -40,7 +117,7 @@ const books = [
     w: 760,
     h: 1170,
     alt: 'Cover of AI in Finance: Agentic Financial Organizations by Ravi S. Bhagavatula and P. K. Prasanna Kumar',
-    text: 'AI agency without boundaries creates risk; automation without judgment makes risk unmanageable. For boards, senior management, risk and technology teams, an architectural framework for adopting bounded agentic AI — scaling intelligence without surrendering accountability.',
+    text: 'For boards, senior management, risk and technology teams: an architectural framework for adopting bounded agentic AI, scaling intelligence without surrendering accountability.',
     link: 'https://www.amazon.com/dp/B0GWZWQ9WY',
   },
   {
@@ -51,9 +128,27 @@ const books = [
     w: 376,
     h: 564,
     alt: 'Cover of The Entrepreneur’s Journey by Ravi S. Bhagavatula',
-    text: 'Human agency starts with the person who must act. Eighteen stages of responsible action, read through the Bhagavad Gita as a structural map and grounded in MAG7 and Global25 companies. In the age of AI, the stages stay the same; the consequences grow larger.',
-    link: 'https://www.amazon.com/s?k=The+Entrepreneur%27s+Journey+Bhagavatula&i=stripbooks',
+    text: 'Eighteen stages of responsible action, read through the Bhagavad Gita as a structural map and grounded in MAG7 and Global25 companies. Published by SutraGrid.',
+    link: 'https://sutragrid.ai/books/entrepreneurs-journey',
   },
+]
+
+const principles = [
+  { n: '01', title: 'Authority Boundary', text: 'Explicit limits on what the system may decide, enforced in the system.' },
+  { n: '02', title: 'Intervention Right', text: 'Protected override: a human can act before the outcome is fixed.' },
+  { n: '03', title: 'Tempo Matching', text: 'Governance that works at execution speed, not committee pace.' },
+  { n: '04', title: 'Reauthorization Cycle', text: 'Authority expires and must be renewed, so it cannot drift.' },
+  { n: '05', title: 'Safe Mode & Rollback', text: 'Degraded states between full operation and shutdown, with a way back.' },
+  { n: '06', title: 'Accountability Mapping', text: 'Responsibility matched to the actual capacity to intervene.' },
+]
+
+const substack = [
+  { date: 'Oct 2026', title: 'When AI Agents Expand Their Own Authority', slug: 'when-ai-agents-expand-their-own-authority' },
+  { date: 'Sep 2026', title: 'Are We Becoming Accountable Spectators?', slug: 'are-we-becoming-accountable-spectators' },
+  { date: 'Sep 2026', title: 'Pacing the AI Frontier Is Not Enough', slug: 'pacing-the-ai-frontier-is-not-enough' },
+  { date: 'Aug 2026', title: 'Investing in Deep Science', slug: 'investing-in-deep-science' },
+  { date: 'Jul 2026', title: 'Human Liberty and Bounded Agency in the Age of AI', slug: 'human-liberty-and-bounded-agency' },
+  { date: 'Apr 2026', title: 'When Agentic Workflows Meet Fiduciary Obligation', slug: 'when-agentic-workflows-meet-fiduciary' },
 ]
 
 // SSRN working papers, grouped by theme, newest first. URL: https://ssrn.com/abstract=<id>
@@ -84,13 +179,12 @@ const paperGroups = [
   },
 ]
 
-const principles = [
-  { n: '01', title: 'Authority Boundary', text: 'Explicit limits on what the system may decide — enforced in the system, not merely defined in policy.' },
-  { n: '02', title: 'Intervention Right', text: 'Protected override without penalty — a human can act before the outcome is fixed.' },
-  { n: '03', title: 'Tempo Matching', text: 'Governance that operates at execution speed, not at the pace of committees.' },
-  { n: '04', title: 'Reauthorization Cycle', text: 'Authority expires and must be renewed, so it cannot drift unchecked.' },
-  { n: '05', title: 'Safe Mode & Rollback', text: 'Degraded states between full operation and shutdown, with a path back.' },
-  { n: '06', title: 'Accountability Mapping', text: 'Responsibility matched to the actual capacity to intervene.' },
+const education = [
+  { what: 'PhD in Physics', where: 'The Ohio State University and Pittsburgh Supercomputing Center', note: 'Computational and statistical physics, in the department of Nobel laureate Kenneth G. Wilson' },
+  { what: 'Integrated B.S.–M.S. in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award' },
+  { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow' },
+  { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris' },
+  { what: 'CFA charterholder', where: 'CFA Institute' },
 ]
 
 export default function Ravi() {
@@ -98,53 +192,151 @@ export default function Ravi() {
     <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Header />
       <main style={{ flex: 1 }}>
+        {/* Hero */}
         <section className={styles.hero}>
-          <div className={styles.wrap}>
-            <p className={styles.identity}>
-              <strong>Ravi S. Bhagavatula, PhD, CFA</strong>
-              <span className={styles.identitySep} aria-hidden="true">|</span>
-              <span className={styles.identityTag}>Books &amp; Research</span>
-            </p>
-            <p className={styles.kicker}>Are you in control of your AI?</p>
-            <h1 className={styles.heroTitle}>AI governance is much more than policies and PDFs.</h1>
-            <p className={styles.heroLead}>
-              It is a question of design feasibility: whether human agency can still be exercised — to see, to slow
-              down, to intervene — once AI acts at execution speed.
-            </p>
-            <div className={styles.ctas}>
-              <a href="#books" className={styles.btnPrimary}>Explore my books &amp; research</a>
-              <a href="#contact" className={styles.btnGhost}>Get in touch</a>
+          <div className={`${styles.wrap} ${styles.heroGrid}`}>
+            <div>
+              <p className={styles.eyebrow}>Managing Partner · WFA Global Investments · New York</p>
+              <h1 className={styles.heroTitle}>Ravi S. Bhagavatula, PhD, CFA</h1>
+              <p className={styles.heroLead}>
+                Investor, builder and author, working where quantitative finance, artificial intelligence and human
+                agency meet. Three decades of building risk and investment platforms for global institutions, now
+                applied to incubating AI-enabled platforms and to how people keep control of them.
+              </p>
+              <div className={styles.ctas}>
+                <a href="#background" className={styles.btnPrimary}>Background</a>
+                <a href="#ventures" className={styles.btnGhost}>Ventures</a>
+                <a href="#contact" className={styles.btnGhost}>Get in touch</a>
+              </div>
             </div>
-            <p className={styles.byline}>
-              Author of <em>Bounded Agency</em> — A Practical Framework for Governing AI Systems
-            </p>
+            <Image
+              src="/books/ravi-headshot.jpg"
+              alt="Ravi S. Bhagavatula"
+              width={320}
+              height={320}
+              className={styles.heroPhoto}
+              priority
+            />
+          </div>
+          <div className={`${styles.wrap} ${styles.facts}`}>
+            {facts.map((f) => (
+              <div key={f.big} className={styles.fact}>
+                <p className={styles.factBig}>{f.big}</p>
+                <p className={styles.factSmall}>{f.small}</p>
+              </div>
+            ))}
           </div>
         </section>
 
-        <section className={styles.section}>
+        {/* Bio */}
+        <section id="background" className={styles.section}>
+          <div className={styles.wrap}>
+            <div className={styles.split}>
+              <div className={styles.splitHead}>
+                <p className={styles.eyebrow}>Profile</p>
+                <h2 className={styles.h2}>From physics to markets to AI governance</h2>
+              </div>
+              <div className={styles.splitBody}>
+                <p>
+                  Ravi S. Bhagavatula is a multi-strategy investor and strategic advisor with more than three decades of
+                  experience at the intersection of financial strategy, quantitative trading, risk quantification and
+                  applied artificial intelligence.
+                </p>
+                <p>
+                  Trained as a theoretical physicist, he began his career in quantitative finance and rose to Senior
+                  Managing Director at UBS and AIG, where he helped build and run large-scale analytical and risk
+                  platforms in highly regulated environments.
+                </p>
+                <p>
+                  As Managing Partner of WFA Global Investments, he manages alternative investments across public and
+                  private markets and incubates AI-enabled platforms, among them QuantFrame, KnowGence and SutraGrid. He
+                  has been an early investor in technology ventures including ideaForge, now publicly listed, and Nexus.
+                </p>
+                <p>
+                  He coined Bounded Agency in AI systems, a framework for deciding where autonomous action may be
+                  permitted and where human responsibility must hold, and develops it through three books, a series of
+                  research papers and his writing on Substack.
+                </p>
+              </div>
+            </div>
+
+            <div className={styles.bioBox}>
+              <p className={styles.eyebrow}>Short bio, for introductions and event programmes</p>
+              <p className={styles.bioText}>
+                Ravi S. Bhagavatula, PhD, CFA, is Managing Partner of WFA Global Investments in New York and a former
+                Senior Managing Director at UBS and AIG. A theoretical physicist by training, he invests across public
+                and private markets, incubates AI-enabled platforms including QuantFrame and KnowGence, and is the
+                author of <em>Bounded Agency: Who Is in Control in the Age of AI?</em>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Career */}
+        <section className={`${styles.section} ${styles.tinted}`}>
+          <div className={styles.wrap}>
+            <p className={styles.eyebrow}>Career</p>
+            <h2 className={styles.h2}>Where the experience comes from</h2>
+            <ol className={styles.timeline}>
+              {career.map((c) => (
+                <li key={c.role + c.org} className={styles.tlItem}>
+                  <span className={styles.tlWhen}>{c.when}</span>
+                  <div>
+                    <h3 className={styles.tlRole}>{c.role}</h3>
+                    <p className={styles.tlOrg}>{c.org}</p>
+                    <p className={styles.tlText}>{c.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* Ventures */}
+        <section id="ventures" className={styles.section}>
+          <div className={styles.wrap}>
+            <p className={styles.eyebrow}>Ventures and incubation</p>
+            <h2 className={styles.h2}>Built and backed through WFA Global</h2>
+            <p className={styles.sectionLead}>
+              WFA Global is a research-driven investment firm that invests in public and private markets and incubates
+              technology companies, with deep roots in the Indo-US corridor.
+            </p>
+            <div className={styles.ventureGrid}>
+              {ventures.map((v) => (
+                <article key={v.name} className={styles.venture}>
+                  <p className={styles.role}>{v.tag}</p>
+                  <h3 className={styles.ventureName}>{v.name}</h3>
+                  <p className={styles.ventureText}>{v.text}</p>
+                  {v.link && (
+                    <a href={v.link} target="_blank" rel="noopener noreferrer" className={styles.ventureLink}>
+                      {v.label} →
+                    </a>
+                  )}
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Idea */}
+        <section className={`${styles.section} ${styles.tinted}`}>
           <div className={styles.wrap}>
             <div className={styles.split}>
               <div className={styles.splitHead}>
                 <p className={styles.eyebrow}>The idea</p>
-                <h2 className={styles.h2}>The limit is not intelligence. It is authority.</h2>
+                <h2 className={styles.h2}>Bounded Agency in AI systems</h2>
               </div>
               <div className={styles.splitBody}>
                 <p>
-                  As delegated AI agency scales, execution remains flawless — but authority is no longer reclaimable.
-                  The organization becomes a spectator to its own decisions.
+                  As AI takes on more decisions, execution can stay flawless while authority quietly moves from people
+                  to systems. A policy can say who should decide; only design decides whether a human still can.
                 </p>
                 <p>
-                  A policy can say who should decide. Only design determines whether a human still can. Governance
-                  becomes real when it is built into the system, not written beside it.
+                  Bounded Agency sets out the minimum a system needs for people to stay able to see, slow down and
+                  intervene, and the test of whether they truly can: reclaimability, the ability to take delegated
+                  authority back before harm becomes irreversible.
                 </p>
               </div>
-            </div>
-            <div className={styles.primHead}>
-              <h3 className={styles.h3}>The six governability primitives</h3>
-              <p>
-                The minimum needed to govern a single AI agent. When multiple agents interact, governance demands
-                considerably more.
-              </p>
             </div>
             <div className={styles.principles}>
               {principles.map((p) => (
@@ -155,46 +347,15 @@ export default function Ravi() {
                 </div>
               ))}
             </div>
-
-            <div className={styles.reclaim}>
-              <div className={styles.reclaimDef}>
-                <p className={styles.eyebrowLight}>Reclaimability is the test</p>
-                <h3 className={styles.reclaimTitle}>Reclaimability</h3>
-                <p className={styles.reclaimLead}>
-                  The degree to which authorized humans can understand, interrupt, constrain, reverse, or withdraw
-                  delegated authority before unacceptable consequences become irreversible.
-                </p>
-                <p className={styles.reclaimBody}>
-                  It is distinct from accountability, which is retrospective, and from oversight, which may be purely
-                  observational. Reclaimability is prospective, tempo-sensitive and architecturally grounded. A system
-                  can be technically stoppable and still not reclaimable.
-                </p>
-              </div>
-              <div className={styles.reclaimTest}>
-                <h4 className={styles.testTitle}>The Reclaimability Test</h4>
-                <p className={styles.testIntro}>Two conditions must hold at the same time.</p>
-                <div className={styles.testItem}>
-                  <p className={styles.testName}>1 · Temporal feasibility</p>
-                  <p>Intervention arrives before harm becomes irreversible.</p>
-                  <p className={styles.formula}>L<sub>rec</sub> ≤ T<sub>harm</sub></p>
-                </div>
-                <div className={styles.testItem}>
-                  <p className={styles.testName}>2 · Capacity feasibility</p>
-                  <p>Escalations do not exceed what human oversight can absorb.</p>
-                  <p className={styles.formula}>r<sub>E</sub> · p<sub>esc</sub> · w ≤ r<sub>O</sub></p>
-                </div>
-                <p className={styles.testNote}>Meeting only one produces the appearance of control, not governability.</p>
-              </div>
-            </div>
-
             <p className={styles.motto}>Bounded agency does not emerge. It must be designed.</p>
           </div>
         </section>
 
-        <section id="books" className={`${styles.section} ${styles.tinted}`}>
+        {/* Books */}
+        <section id="books" className={styles.section}>
           <div className={styles.wrap}>
-            <p className={styles.eyebrow}>My books</p>
-            <h2 className={styles.h2}>An argument that threads three books.</h2>
+            <p className={styles.eyebrow}>Books</p>
+            <h2 className={styles.h2}>One argument across three books</h2>
             <p className={styles.sectionLead}>
               The framework, its application to financial institutions, and the human discipline of responsible action
               that sits underneath both.
@@ -208,7 +369,7 @@ export default function Ravi() {
                   <p className={styles.bookSub}>{b.subtitle}</p>
                   <p className={styles.bookText}>{b.text}</p>
                   <a href={b.link} target="_blank" rel="noopener noreferrer" className={styles.bookLink}>
-                    Book Link
+                    About the book
                   </a>
                 </article>
               ))}
@@ -216,13 +377,73 @@ export default function Ravi() {
           </div>
         </section>
 
+        {/* Writing */}
+        <section id="writing" className={`${styles.section} ${styles.tinted}`}>
+          <div className={styles.wrap}>
+            <p className={styles.eyebrow}>Writing</p>
+            <h2 className={styles.h2}>Essays and readings</h2>
+            <div className={styles.writeGrid}>
+              <div>
+                <h3 className={styles.paperTheme}>On Substack · AI, finance and agency</h3>
+                <ul className={styles.paperList}>
+                  {substack.map((a) => (
+                    <li key={a.slug} className={styles.articleRow}>
+                      <span className={styles.paperDate}>{a.date}</span>
+                      <a
+                        href={`https://ravisbhagavatula.substack.com/p/${a.slug}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.articleLink}
+                      >
+                        {a.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href="https://ravisbhagavatula.substack.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.ventureLink}
+                >
+                  All essays and subscribe →
+                </a>
+              </div>
+              <div>
+                <h3 className={styles.paperTheme}>On SutraGrid · Ancient wisdom for action under uncertainty</h3>
+                <p className={styles.writeText}>
+                  Readings that take a real company or a working life through the eighteen stages of{' '}
+                  <em>The Entrepreneur’s Journey</em>, with more published regularly.
+                </p>
+                <ul className={styles.paperList}>
+                  <li className={styles.articleRow}>
+                    <span className={styles.paperDate}>Reading</span>
+                    <a
+                      href="https://sutragrid.ai/yatras/google-in-eighteen-stages"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.articleLink}
+                    >
+                      Google in eighteen stages
+                    </a>
+                  </li>
+                </ul>
+                <a href="https://sutragrid.ai/yatras" target="_blank" rel="noopener noreferrer" className={styles.ventureLink}>
+                  All readings on SutraGrid →
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Research */}
         <section id="research" className={styles.section}>
           <div className={styles.wrap}>
             <p className={styles.eyebrow}>Research</p>
-            <h2 className={styles.h2}>Selected Research</h2>
+            <h2 className={styles.h2}>Selected research</h2>
             <p className={styles.sectionLead}>
-              On Bounded Agency in AI systems, inference models, and human agency and its implications — all
-              available on SSRN.
+              Working papers on SSRN, building on earlier peer-reviewed physics research published in journals
+              including <em>Physical Review Letters</em> and <em>Physical Review</em>.
             </p>
             {paperGroups.map((g) => (
               <div key={g.theme} className={styles.paperGroup}>
@@ -252,54 +473,44 @@ export default function Ravi() {
           </div>
         </section>
 
-        <section className={`${styles.section} ${styles.ruled}`}>
+        {/* Education */}
+        <section className={`${styles.section} ${styles.tinted}`}>
           <div className={styles.wrap}>
-            <div className={styles.split}>
-              <div className={styles.splitHead}>
-                <Image
-                  src="/books/ravi-headshot.jpg"
-                  alt="Ravi S. Bhagavatula"
-                  width={320}
-                  height={320}
-                  className={styles.headshot}
-                />
-                <p className={styles.eyebrow}>About</p>
-                <h2 className={styles.h2}>Ravi S. Bhagavatula, PhD, CFA</h2>
-              </div>
-              <div className={styles.splitBody}>
-                <p>
-                  Ravi coined the concept of Bounded Agency in AI systems — where autonomous action should be permitted
-                  and where human responsibility must hold — and develops it through a background in physics, finance
-                  and interdisciplinary research.
-                </p>
-                <p>
-                  He is Managing Partner at WFA Global Investments, a multi-strategy investor across public and
-                  private markets and alternative investments, with interests spanning frontier technologies,
-                  quantum computing and AI governance.
-                </p>
-                <p className={styles.links}>
-                  <a href="https://www.linkedin.com/in/rbhagavatula" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                  <a href="https://ravisbhagavatula.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
-                </p>
-              </div>
-            </div>
+            <p className={styles.eyebrow}>Education and credentials</p>
+            <h2 className={styles.h2}>Physics, finance and management</h2>
+            <ul className={styles.eduList}>
+              {education.map((e) => (
+                <li key={e.what} className={styles.eduItem}>
+                  <h3 className={styles.tlRole}>{e.what}</h3>
+                  <p className={styles.tlOrg}>{e.where}</p>
+                  {e.note && <p className={styles.tlText}>{e.note}</p>}
+                </li>
+              ))}
+            </ul>
+            <p className={styles.links}>
+              <a href="https://www.linkedin.com/in/rbhagavatula" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://ravisbhagavatula.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
+              <a href="https://sutragrid.ai" target="_blank" rel="noopener noreferrer">SutraGrid</a>
+              <a href="mailto:ravi@wfaglobal.com">ravi@wfaglobal.com</a>
+            </p>
           </div>
         </section>
 
+        {/* Contact */}
         <section id="contact" className={styles.contact}>
           <div className={`${styles.wrap} ${styles.contactGrid}`}>
             <div>
               <p className={styles.eyebrowLight}>Get in touch</p>
-              <h2 className={styles.h2Light}>Is your AI governable by design?</h2>
+              <h2 className={styles.h2Light}>Let’s talk</h2>
               <p className={styles.contactLead}>
-                For briefings, board conversations, research collaboration, partnerships or speaking, send a note and
-                I’ll reply personally.
+                For partnerships, investment conversations, board and executive advisory, research collaboration or
+                speaking, send a note and I’ll reply personally.
               </p>
               <ul className={styles.contactList}>
-                <li>AI governance briefings</li>
-                <li>Board and executive advisory</li>
+                <li>Partnerships and white-label platforms</li>
+                <li>Investment and co-investment</li>
+                <li>Board and executive advisory on AI governance</li>
                 <li>Research collaboration</li>
-                <li>Partnership explorations</li>
                 <li>Speaking, book events and bulk orders</li>
               </ul>
             </div>
@@ -308,10 +519,10 @@ export default function Ravi() {
                 source="books"
                 topics={[
                   'General inquiry',
-                  'AI governance briefing',
+                  'Partnership',
+                  'Investment or co-investment',
                   'Board or executive advisory',
                   'Research collaboration',
-                  'Partnership exploration',
                   'Speaking, book events and bulk orders',
                 ]}
                 fallbackEmail="ravi@wfaglobal.com"
