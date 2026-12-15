@@ -10,7 +10,7 @@ export default function Footer() {
       <div className={styles.footerInner}>
         <div className={styles.fl}>
           <Image src="/logo.png" alt="WFA Global" width={32} height={32} />
-          <span>WFA Global Investments&nbsp;LLC</span>
+          <span>WFA Global Investments</span>
         </div>
         <div className={styles.fd}>
           <p className={styles.tagline}>Systematic Investing · Private Markets · Technology&nbsp;Incubation</p>
