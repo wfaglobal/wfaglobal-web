@@ -11,12 +11,14 @@ export default function Home() {
         <div className={styles.bodyWrap}>
           <h1 className={styles.heading}>Co-Creating the Future with Global Connectivity</h1>
           <div className={styles.bodyText}>
+            <p>WFA Global Investments is a privately held firm active in systematic investing, private markets and technology incubation.</p>
             <p>Our investment philosophy is anchored in three core pillars—<strong>Wisdom, Foresight, and Action</strong>. These principles guide how we identify, evaluate, and support opportunities across a rapidly evolving global investment landscape.</p>
             <blockquote className={styles.pullQuote}>
               <p>We approach alternative investing with an entrepreneurial mindset, systematically constructing diversified multi-asset strategies that span both public and private markets.</p>
             </blockquote>
             <p>In public markets, we apply systematic quantitative strategies across equities, fixed income, commodities, digital assets, and volatility.</p>
-            <p>In private markets, our investment thesis centers on fostering innovation and original thinking by incubating and supporting visionary early-stage startups, both within WFA Global and alongside founders, shaping the next generation of intelligent systems and technology platforms.</p>
+            <p>In private markets, we make long-term investments and co-investments in visionary early-stage companies, alongside their founders.</p>
+            <p>Through technology incubation, we develop proprietary technology platforms within WFA Global, shaping the next generation of intelligent systems.</p>
             <blockquote className={styles.pullQuote}>
               <p>Through selective co-investments in frontier technologies and the application of systematic quantitative strategies—including AI, fintech, deeptech, quantum computing, cybersecurity, and sustainability—we aim to catalyze sustainable growth, build resilience, and generate long-term value across market cycles.</p>
             </blockquote>
