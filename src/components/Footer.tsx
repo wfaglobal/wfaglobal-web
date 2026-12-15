@@ -10,10 +10,11 @@ export default function Footer() {
       <div className={styles.footerInner}>
         <div className={styles.fl}>
           <Image src="/logo.png" alt="WFA Global" width={32} height={32} />
-          <span>WFA Global Investments</span>
+          <span>WFA Global Investments&nbsp;LLC</span>
         </div>
         <div className={styles.fd}>
-          The content provided on this website is for informational purposes only and does not constitute investment advice, a solicitation, or a recommendation to buy or sell any securities. <span style={{ whiteSpace: "nowrap" }}>© {year} WFA Global®</span>
+          <p className={styles.tagline}>Systematic Investing · Private Markets · Technology&nbsp;Incubation</p>
+          The content provided on this website is for informational purposes only and does not constitute investment advice, a solicitation, or a recommendation to buy or sell any securities. <span style={{ whiteSpace: "nowrap" }}>© {year} WFA Global®. All rights reserved.</span>
         </div>
         <nav className={styles.fr}>
           <Link href="/">Home</Link>
