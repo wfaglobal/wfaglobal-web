@@ -218,8 +218,8 @@ const paperGroups = [
 ]
 
 const education: { what: string; where: string; note?: string; side: 'physics' | 'management' }[] = [
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University · Pittsburgh Supercomputing Center (University of Pittsburgh and Carnegie Mellon University)', note: 'Spatially extended dynamical systems, in the department led by the 1982 Nobel laureate in Physics. Worked with researchers and faculty across institutions, and with IBM T. J. Watson Research Center and Wolfram Research.', side: 'physics' },
   { what: 'Integrated BS and MS in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award', side: 'physics' },
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University · Pittsburgh Supercomputing Center (University of Pittsburgh and Carnegie Mellon University)', note: 'Spatially extended dynamical systems, in the department led by the 1982 Nobel laureate in Physics. Worked with researchers and faculty across institutions, and with IBM T. J. Watson Research Center and Wolfram Research.', side: 'physics' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow', side: 'management' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris', side: 'management' },
   { what: 'CFA charterholder', where: 'CFA Institute', side: 'management' },
@@ -593,19 +593,23 @@ export default async function Ravi() {
           <div className={styles.wrap}>
             <p className={styles.eyebrow}>Education and credentials</p>
             <h2 className={styles.h2}>Physics, finance and management</h2>
-            {/* Two rows: PhD beside Wharton and TRIUM, IIT beside CFA, so the dividers line up across columns */}
+            {/* Two rows: IIT beside Wharton, PhD beside TRIUM and CFA, so the dividers line up across columns */}
             <div className={styles.eduList}>
               {[
                 { cls: styles.eduP1, items: [education[0]] },
-                { cls: styles.eduM1, items: [education[2], education[3]] },
+                { cls: styles.eduM1, items: [education[2]] },
                 { cls: styles.eduP2, items: [education[1]] },
-                { cls: styles.eduM2, items: [education[4]] },
+                { cls: styles.eduM2, items: [education[3], education[4]] },
               ].map((cell, i) => (
                 <ul key={i} className={`${styles.eduCol} ${cell.cls}`}>
                   {cell.items.map((e) => (
                     <li key={e.what} className={styles.eduItem}>
                       <h3 className={styles.tlRole}>{e.what}</h3>
-                      <p className={styles.tlOrg}>{e.where}</p>
+                      <p className={styles.tlOrg}>
+                        {e.where.split(/ · | (?=\(University)/).map((w) => (
+                          <span key={w} className={styles.eduOrg}>{w}</span>
+                        ))}
+                      </p>
                       {e.note && <p className={styles.tlText}>{e.note}</p>}
                     </li>
                   ))}
