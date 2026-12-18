@@ -280,7 +280,8 @@ export default async function Ravi() {
                 <p>
                   Ravi S. Bhagavatula is a multi-strategy investor and strategic advisor with more than three decades of
                   experience at the intersection of financial strategy, quantitative trading, risk quantification and
-                  applied artificial intelligence.
+                  applied artificial intelligence. His experience spans alpha research, systematic trading platforms,
+                  portfolio construction and risk management.
                 </p>
                 <p>
                   Trained as a theoretical physicist, he began his career in quantitative finance and rose to Senior
@@ -316,7 +317,7 @@ export default async function Ravi() {
         <section className={`${styles.section} ${styles.tinted}`}>
           <div className={styles.wrap}>
             <p className={styles.eyebrow}>Career</p>
-            <h2 className={styles.h2}>Where the experience comes from</h2>
+            <h2 className={styles.h2}>Three decades across markets and technology</h2>
             <ol className={styles.timeline}>
               {career.map((c) => (
                 <li key={c.role + c.org} className={styles.tlItem}>
@@ -367,6 +368,20 @@ export default async function Ravi() {
             <p className={styles.writeText}>
               Ravi also personally seed-funded ideaForge, the Indian drone maker now publicly listed, and continues to
               support its innovation as a shareholder.
+            </p>
+            <p className={styles.writeText}>
+              Beyond ideaForge, he has seed-funded other companies and made several angel investments. He wrote about
+              the thinking behind building an angel portfolio in{' '}
+              <a
+                href="https://rpc.cfainstitute.org/blogs/enterprising-investor/2024/from-sandpiles-to-angel-investments"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.orgLink}
+              >
+                From Sandpiles to Angel Investments
+              </a>
+              , published by CFA Institute in 2024, which uses the physics of sandpiles to explain why a few investments
+              drive most of the returns.
             </p>
           </div>
         </section>
