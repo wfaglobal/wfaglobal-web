@@ -380,7 +380,7 @@ export default async function Ravi() {
               >
                 From Sandpiles to Angel Investments
               </a>
-              , published by CFA Institute in 2024, which uses the physics of sandpiles to explain why a few investments
+              , published by CFA Institute in 2024, which uses the physics of sandpiles to explain how a few investments
               drive most of the returns.
             </p>
           </div>
