@@ -219,7 +219,7 @@ const paperGroups = [
 
 const education: { what: string; where: string; note?: string; side: 'physics' | 'management' }[] = [
   { what: 'Integrated BS and MS in Physics', where: 'Indian Institute of Technology (IIT) Kanpur', note: 'Best Project Award', side: 'physics' },
-  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University · Pittsburgh Supercomputing Center (University of Pittsburgh and Carnegie Mellon University)', note: 'Spatially extended dynamical systems, in the department led by the 1982 Nobel laureate in Physics. Worked with researchers and faculty across institutions, and with IBM T. J. Watson Research Center and Wolfram Research.', side: 'physics' },
+  { what: 'PhD and postdoctoral research in Physics', where: 'The Ohio State University · Pittsburgh Supercomputing Center (University of Pittsburgh and Carnegie Mellon University)', note: 'Spatially extended dynamical systems, in the department led by the 1982 Nobel laureate in Physics. Worked with researchers and faculty across institutions, including IBM T. J. Watson Research Center and Wolfram Research.', side: 'physics' },
   { what: 'Advanced Management Program', where: 'The Wharton School, University of Pennsylvania', note: 'Sponsored Fellow', side: 'management' },
   { what: 'TRIUM Global Executive MBA', where: 'NYU Stern, London School of Economics and HEC Paris', side: 'management' },
   { what: 'CFA charterholder', where: 'CFA Institute', side: 'management' },
@@ -451,8 +451,19 @@ export default async function Ravi() {
             <p className={styles.eyebrow}>Writing</p>
             <h2 className={styles.h2}>Essays and readings</h2>
             <div className={styles.writeGrid}>
-              <div>
+              <div className={styles.writeCol}>
                 <h3 className={styles.paperTheme}>On Substack · AI, finance and agency</h3>
+                <p className={styles.writeText}>
+                  From markets to civilization:{' '}
+                  <a
+                    href={`${SUBSTACK}/p/how-this-substack-is-organized`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.orgLink}
+                  >
+                    how this Substack is organized
+                  </a>
+                </p>
                 <ul className={styles.paperList}>
                   {essays.map((a) => (
                     <li key={a.url} className={styles.articleRow}>
@@ -477,11 +488,10 @@ export default async function Ravi() {
                   All essays and subscribe →
                 </a>
               </div>
-              <div>
-                <h3 className={styles.paperTheme}>On SutraGrid · Ancient wisdom for managing action under uncertainty</h3>
+              <div className={styles.writeCol}>
+                <h3 className={styles.paperTheme}>On SutraGrid · Wisdom for action under uncertainty</h3>
                 <p className={styles.writeText}>
-                  Readings that take a real company or a working life through the eighteen stages of{' '}
-                  <em>The Entrepreneur’s Journey</em>, with more published regularly.
+                  Companies and lives, from <em>The Entrepreneur’s Journey</em>
                 </p>
                 <ul className={styles.paperList}>
                   <li className={styles.articleRow}>
