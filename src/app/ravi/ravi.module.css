@@ -205,6 +205,10 @@
 .orgLink:hover { color: var(--blue); }
 .eduList { list-style: none; }
 .eduCol { list-style: none; }
+/* Even line breaks: no single word left alone on a last line */
+.eduItem h3, .eduItem p { text-wrap: balance; }
+.eduItem .tlText { text-wrap: pretty; }
+.eduOrg { display: block; }
 
 .eduP1, .eduM1, .eduP2, .eduM2 { min-width: 0; }
 @media (max-width: 900px) {
