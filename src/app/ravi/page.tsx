@@ -370,7 +370,7 @@ export default async function Ravi() {
               support its innovation as a shareholder.
             </p>
             <p className={styles.writeText}>
-              Beyond ideaForge, he has seed-funded other companies and made several angel investments. He wrote about
+              He has also seed-funded other companies and made several angel investments. He wrote about
               the thinking behind building an angel portfolio in{' '}
               <a
                 href="https://rpc.cfainstitute.org/blogs/enterprising-investor/2024/from-sandpiles-to-angel-investments"
