@@ -25,7 +25,7 @@ const facts = [
   { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance, risk management and applied AI' },
   { big: 'UBS · AIG', small: 'Former Senior Managing Director, specializing in quantitative methodologies' },
   { big: 'Incubator', small: 'of AI-enabled platforms in finance, governance and knowledge' },
-  { big: 'Three books', small: 'on AI governance, finance and entrepreneurship' },
+  { big: 'Author', small: 'of books on AI governance, finance and entrepreneurship' },
 ]
 
 const career: { when: string; role: string; org: string; link?: string; text: string }[] = [
@@ -345,7 +345,7 @@ export default async function Ravi() {
         <section id="ventures" className={styles.section}>
           <div className={styles.wrap}>
             <p className={styles.eyebrow}>Ventures and incubation</p>
-            <h2 className={styles.h2}>Built and backed through WFA Global</h2>
+            <h2 className={styles.h2}>Built and backed through WFA Global and more</h2>
             <p className={styles.sectionLead}>
               WFA Global is a research-driven investment firm that invests in public and private markets and incubates
               technology companies, with deep roots in the Indo-US corridor. A selection of its incubations, with more in
