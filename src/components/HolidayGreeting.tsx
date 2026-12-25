@@ -35,8 +35,10 @@ export default function HolidayGreeting() {
       // on screens too short for that, center it in the space below the header instead
       const ratio = 1536 / 1100
       const vmin = Math.min(innerWidth, innerHeight) / 100
-      const w = Math.min(680, innerWidth - 8 * vmin, (innerHeight - 2 * (hb + 16)) * ratio)
-      if (w >= Math.min(520, innerWidth - 8 * vmin)) {
+      // On phones the card takes 88% of the width, so it clearly floats with space on both sides
+      const maxW = innerWidth < 600 ? innerWidth * 0.88 : innerWidth - 8 * vmin
+      const w = Math.min(680, maxW, (innerHeight - 2 * (hb + 16)) * ratio)
+      if (w >= Math.min(520, maxW)) {
         setCardW(Math.floor(w))
         setPadTop(Math.round((innerHeight - w / ratio) / 2 - hb))
       }
