@@ -16,12 +16,8 @@ export default function Header() {
           <Image src="/logo.png" alt="WFA Global" width={90} height={90} className={styles.logoImg} priority />
           <span className={styles.logoRule} aria-hidden="true" />
           <div className={styles.logoName}>
-            <span className={styles.logoMark}>WFA GLOBAL</span>
-            <span className={styles.logoSub} aria-label="INVESTMENTS">
-              {'INVESTMENTS'.split('').map((ch, i) => (
-                <span key={i} aria-hidden="true">{ch}</span>
-              ))}
-            </span>
+            <span className={styles.logoMark}>WFA GLOBAL</span>{' '}
+            <span className={styles.logoSub}>INVESTMENTS</span>
           </div>
         </Link>
 

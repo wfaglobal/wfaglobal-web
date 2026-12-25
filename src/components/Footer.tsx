@@ -9,8 +9,12 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.footerInner}>
         <div className={styles.fl}>
-          <Image src="/logo.png" alt="WFA Global" width={32} height={32} />
-          <span>WFA Global Investments</span>
+          <Image src="/logo.png" alt="WFA Global" width={36} height={36} />
+          <span className={styles.flRule} aria-hidden="true" />
+          <div className={styles.flName}>
+            <span className={styles.flMark}>WFA GLOBAL</span>{' '}
+            <span className={styles.flSub}>INVESTMENTS</span>
+          </div>
         </div>
         <div className={styles.fd}>
           <p className={styles.tagline}>Systematic Investing · Private Markets · Technology&nbsp;Incubation</p>

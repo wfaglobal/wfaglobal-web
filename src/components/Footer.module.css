@@ -2,7 +2,11 @@
 .footerInner { max-width: 900px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 2rem; }
 .fl { display: flex; align-items: center; gap: 0.65rem; }
 .fl img { opacity: 0.9; }
-.fl span { font-size: 0.8rem; font-weight: 500; color: rgba(255,255,255,0.85); letter-spacing: 0.08em; }
+/* Same lockup as the header, at footer size */
+.flRule { width: 1px; align-self: stretch; margin: 0.15rem 0.1rem; background: rgba(255,255,255,0.5); }
+.flName { display: flex; flex-direction: column; color: rgba(255,255,255,0.92); font-family: 'Source Serif 4', serif; line-height: 1; font-size: 1.05rem; white-space: nowrap; }
+.flMark { letter-spacing: 0.07em; margin-right: -0.07em; }
+.flSub { font-size: 0.5em; letter-spacing: 0.645em; margin-right: -0.645em; margin-top: 0.32em; }
 .fd { font-size: 0.7rem; color: rgba(255,255,255,0.65); line-height: 1.7; max-width: 560px; text-align: center; }
 .tagline { color: rgba(255,255,255,0.85); margin-bottom: 0.35rem; }
 .fr { display: flex; gap: 1.1rem; font-size: 0.72rem; line-height: 1.9; letter-spacing: 0.06em; }
