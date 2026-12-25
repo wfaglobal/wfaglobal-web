@@ -11,6 +11,7 @@ export default function Home() {
       <main style={{ flex: 1 }}>
         <div className={styles.bodyWrap}>
           <h1 className={styles.heading}>Co-Creating the Future with Global Connectivity</h1>
+          <p className={styles.tagline}>Investing in ideas. Building for the future.</p>
           <div className={styles.bodyText}>
             <p>WFA Global Investments is a privately held firm active in systematic investing, private markets and technology incubation.</p>
             <p>Our investment philosophy is anchored in three core pillars—<strong>Wisdom, Foresight, and Action</strong>. These principles guide how we identify, evaluate, and support opportunities across a rapidly evolving global investment landscape.</p>
