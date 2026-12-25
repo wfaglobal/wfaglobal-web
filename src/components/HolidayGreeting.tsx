@@ -7,14 +7,15 @@ import styles from './HolidayGreeting.module.css'
 const SHOW_FROM = Date.parse('2026-12-25T00:00:00-05:00')
 const HIDE_FROM = Date.parse('2027-01-09T00:00:00-05:00')
 const DELAY_MS = 900 // pause after the page loads
-const HOLD_MS = 7000 // time fully visible before it closes itself
-const FADE_MS = 1100 // must match the transition in the CSS
+const HOLD_MS = 5000 // time fully visible before it closes itself
+const FADE_MS = 2600 // must match the transition in the CSS
 const SEEN_KEY = 'wfa-holiday-2027-seen'
 
 type Phase = 'off' | 'enter' | 'shown' | 'leave'
 
 export default function HolidayGreeting() {
   const [phase, setPhase] = useState<Phase>('off')
+  const [top, setTop] = useState(0)
 
   useEffect(() => {
     const now = Date.now()
@@ -23,7 +24,12 @@ export default function HolidayGreeting() {
       if (sessionStorage.getItem(SEEN_KEY)) return
       sessionStorage.setItem(SEEN_KEY, '1')
     } catch {}
-    const t1 = setTimeout(() => setPhase('enter'), DELAY_MS)
+    const t1 = setTimeout(() => {
+      // Keep the site header uncovered: start the greeting below whatever part of it is on screen
+      const h = document.querySelector('header')
+      setTop(h ? Math.max(0, Math.round(h.getBoundingClientRect().bottom)) : 0)
+      setPhase('enter')
+    }, DELAY_MS)
     const t2 = setTimeout(() => setPhase('shown'), DELAY_MS + 40)
     const t3 = setTimeout(() => setPhase('leave'), DELAY_MS + 40 + FADE_MS + HOLD_MS)
     return () => [t1, t2, t3].forEach(clearTimeout)
@@ -44,7 +50,11 @@ export default function HolidayGreeting() {
   const close = () => setPhase('leave')
 
   return (
-    <div className={`${styles.overlay} ${phase === 'shown' ? styles.visible : ''}`} onClick={close} role="presentation">
+    <div className={`${styles.overlay} ${phase === 'shown' ? styles.visible : ''}`}
+      style={{ top, ['--top' as string]: `${top}px` }}
+      onClick={close}
+      role="presentation"
+    >
       <figure className={styles.card} role="dialog" aria-label="Season's greetings from WFA Global" onClick={(e) => e.stopPropagation()}>
         <img
           src="/holiday/season-greetings-2027.jpg"
