@@ -14,7 +14,15 @@ export default function Header() {
       <div className={styles.navInner}>
         <Link href="/" className={styles.logoBlock}>
           <Image src="/logo.png" alt="WFA Global" width={90} height={90} className={styles.logoImg} priority />
-          <div className={styles.logoName}>WFA GLOBAL INVESTMENTS</div>
+          <span className={styles.logoRule} aria-hidden="true" />
+          <div className={styles.logoName}>
+            <span className={styles.logoMark}>WFA GLOBAL</span>
+            <span className={styles.logoSub} aria-label="INVESTMENTS">
+              {'INVESTMENTS'.split('').map((ch, i) => (
+                <span key={i} aria-hidden="true">{ch}</span>
+              ))}
+            </span>
+          </div>
         </Link>
 
         {/* Desktop nav */}
