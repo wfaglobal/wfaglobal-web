@@ -65,7 +65,7 @@ const ventures = [
   {
     name: 'QuantFrame',
     tag: 'Wealth technology · built and incubated by WFA Global',
-    text: 'Partner-branded platforms for wealth advisory, OCIO, alternative investment management and angel investment groups: Q-Alts for family offices, funds and angel groups, Q-Client and Q-Estate for families, and the QuantFrame Platform for advisers, all calculated by one private engine. Powers UttaraGlobal in India.',
+    text: 'Partner-branded platforms for wealth advisory, OCIO, alternative investment management and angel investment groups: Q-Alts for family offices, funds and angel groups, Q-Client and Q-Estate for families, and the QuantFrame Platform for advisers, all calculated by one private engine.',
     link: 'https://quantframe.com',
     label: 'quantframe.com',
   },
