@@ -1,6 +1,7 @@
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import HexGrid from '@/components/HexGrid'
+import HolidayGreeting from '@/components/HolidayGreeting'
 import styles from './page.module.css'
 
 export default function Home() {
@@ -28,6 +29,7 @@ export default function Home() {
         <HexGrid />
       </main>
       <Footer />
+      <HolidayGreeting />
     </div>
   )
 }

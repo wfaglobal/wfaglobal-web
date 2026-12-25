@@ -1,0 +1,62 @@
+'use client'
+
+import { useEffect, useState } from 'react'
+import styles from './HolidayGreeting.module.css'
+
+// Shown from December 25, 2026 through January 8, 2027 (Eastern time), once per browser session.
+const SHOW_FROM = Date.parse('2026-12-25T00:00:00-05:00')
+const HIDE_FROM = Date.parse('2027-01-09T00:00:00-05:00')
+const DELAY_MS = 900 // pause after the page loads
+const HOLD_MS = 7000 // time fully visible before it closes itself
+const FADE_MS = 1100 // must match the transition in the CSS
+const SEEN_KEY = 'wfa-holiday-2027-seen'
+
+type Phase = 'off' | 'enter' | 'shown' | 'leave'
+
+export default function HolidayGreeting() {
+  const [phase, setPhase] = useState<Phase>('off')
+
+  useEffect(() => {
+    const now = Date.now()
+    if (now < SHOW_FROM || now >= HIDE_FROM) return
+    try {
+      if (sessionStorage.getItem(SEEN_KEY)) return
+      sessionStorage.setItem(SEEN_KEY, '1')
+    } catch {}
+    const t1 = setTimeout(() => setPhase('enter'), DELAY_MS)
+    const t2 = setTimeout(() => setPhase('shown'), DELAY_MS + 40)
+    const t3 = setTimeout(() => setPhase('leave'), DELAY_MS + 40 + FADE_MS + HOLD_MS)
+    return () => [t1, t2, t3].forEach(clearTimeout)
+  }, [])
+
+  useEffect(() => {
+    if (phase === 'leave') {
+      const t = setTimeout(() => setPhase('off'), FADE_MS)
+      return () => clearTimeout(t)
+    }
+    if (phase !== 'shown') return
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setPhase('leave')
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [phase])
+
+  if (phase === 'off') return null
+  const close = () => setPhase('leave')
+
+  return (
+    <div className={`${styles.overlay} ${phase === 'shown' ? styles.visible : ''}`} onClick={close} role="presentation">
+      <figure className={styles.card} role="dialog" aria-label="Season's greetings from WFA Global" onClick={(e) => e.stopPropagation()}>
+        <img
+          src="/holiday/season-greetings-2027.jpg"
+          width={1536}
+          height={1100}
+          alt="Season's Greetings from WFA Global Investments. Wishing you a wonderful holiday season and an inspiring 2027."
+          className={styles.img}
+        />
+        <button type="button" className={styles.close} onClick={close} aria-label="Close greeting">
+          ×
+        </button>
+      </figure>
+    </div>
+  )
+}
