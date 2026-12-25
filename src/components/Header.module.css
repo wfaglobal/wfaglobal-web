@@ -7,7 +7,7 @@
 .logoName { display: flex; flex-direction: column; color: #fff; font-family: 'Source Serif 4', serif; line-height: 1; font-size: 2.55rem; }
 .logoMark { font-size: 1em; font-weight: 400; letter-spacing: 0.07em; margin-right: -0.07em; }
 /* INVESTMENTS at about half the height of WFA GLOBAL, its letters spread to the same width, as on the brand card */
-.logoSub { font-size: 0.5em; font-weight: 400; letter-spacing: 0.645em; margin-right: -0.645em; margin-top: 0.32em; color: rgba(255,255,255,0.92); white-space: nowrap; }
+.logoSub { font-size: 0.5em; font-weight: 400; letter-spacing: 0.675em; margin-right: -0.675em; padding-left: 0.25em; margin-top: 0.32em; color: rgba(255,255,255,0.92); white-space: nowrap; }
 .navLinks { display: flex; list-style: none; justify-content: flex-end; gap: 0.5rem; }
 .navLinks li a { display: flex; align-items: center; padding: 0.4rem 1.25rem; font-size: 0.85rem; color: rgba(255,255,255,0.65); text-decoration: none; letter-spacing: 0.04em; border-bottom: 3px solid transparent; transition: all 0.15s; }
 .navLinks li a:hover { color: #fff; }
