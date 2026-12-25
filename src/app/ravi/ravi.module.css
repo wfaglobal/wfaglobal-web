@@ -220,3 +220,8 @@
 @media (max-width: 900px) {
   .eduP1 { order: 1; } .eduP2 { order: 2; } .eduM1 { order: 3; } .eduM2 { order: 4; }
 }
+
+/* Even line breaks: headings, titles and labels balance their lines; body text avoids a lone word on the last line */
+.wrap h2, .wrap h3, .h2, .tlRole, .tlOrg, .role, .bookTitle, .bookSub, .paperTitle, .paperSub, .paperTheme, .writeText, .factBig, .eyebrow, .eduOrg { text-wrap: balance; }
+.wrap p, .wrap li, .bookText, .ventureText, .tlText, .factSmall, .sectionLead, .heroLead, .bioText, .section p { text-wrap: pretty; }
+.nb { white-space: nowrap; }
