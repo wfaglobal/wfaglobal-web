@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://wfaglobal.com'),
   title: 'Ravi S. Bhagavatula, PhD, CFA — Investor, Builder, Author',
   description:
-    'Managing Partner of WFA Global Investments. Three decades in quantitative finance, former Senior Managing Director at UBS and AIG, incubator of AI-enabled platforms, and author of Bounded Agency.',
+    'Managing Partner of WFA Global Investments. Three decades in quantitative finance, former Senior Managing Director at UBS and AIG, builder and incubator of AI-enabled platforms, and author of Bounded Agency.',
   openGraph: {
     title: 'Ravi S. Bhagavatula, PhD, CFA',
     description:
-      'Investor, builder and author: quantitative finance, incubation of AI-enabled platforms, and Bounded Agency in AI systems.',
+      'Investor, builder and author: quantitative finance, building and incubating AI-enabled platforms, and Bounded Agency in AI systems.',
     url: 'https://wfaglobal.com/ravi',
     images: ['/books/ravi-headshot.jpg'],
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const facts = [
   { big: '30+ years', small: 'as a multi-strategy investor, across quantitative finance, risk management and applied AI' },
   { big: 'UBS · AIG', small: 'Former Senior Managing Director, specializing in quantitative methodologies' },
-  { big: 'Incubator', small: 'of AI-enabled platforms in finance, governance and knowledge' },
+  { big: 'Builder', small: 'and incubator of AI-enabled platforms in finance, governance and knowledge' },
   { big: 'Author', small: 'of books on AI governance, finance and entrepreneurship' },
 ]
 
@@ -33,12 +33,12 @@ const career: { when: string; role: string; org: string; link?: string; text: st
     when: 'Today',
     role: 'Managing Partner',
     org: 'WFA Global Investments',
-    text: 'Manages alternative investments across public and private markets: systematic, multi-asset and ETF strategies, and early-stage technology ventures. Incubates AI-enabled decision platforms.',
+    text: 'Manages alternative investments across public and private markets: systematic, multi-asset and ETF strategies, and early-stage technology ventures. Builds and incubates AI-enabled decision platforms.',
   },
   {
     when: 'Today',
     role: 'Founder',
-    org: 'QuantFrame, KnowGence, SutraGrid and other ventures',
+    org: 'QuantFrame, KnowGence, MechInfer, SutraGrid and other ventures',
     text: 'Builds the companies WFA Global incubates: a wealth-technology platform, an AI-governance diagnostic, a knowledge platform grounded in the Bhagavad Gita, and more in development.',
   },
   {
@@ -64,14 +64,14 @@ const career: { when: string; role: string; org: string; link?: string; text: st
 const ventures = [
   {
     name: 'QuantFrame',
-    tag: 'Wealth technology · incubated by WFA Global',
+    tag: 'Wealth technology · built and incubated by WFA Global',
     text: 'Partner-branded platforms for wealth advisory, OCIO, alternative investment management and angel investment groups: Q-Alts for family offices, funds and angel groups, Q-Client and Q-Estate for families, and the QuantFrame Platform for advisers, all calculated by one private engine. Powers UttaraGlobal in India.',
     link: 'https://quantframe.com',
     label: 'quantframe.com',
   },
   {
     name: 'KnowGence',
-    tag: 'AI governance · incubated by WFA Global',
+    tag: 'AI governance · built and incubated by WFA Global',
     text: 'Puts Bounded Agency into practice: the BAL Score diagnostic for how much authority institutions delegate to AI, with research carried by the KnowGence Research Foundation.',
     link: 'https://knowgence.com',
     label: 'knowgence.com',
@@ -236,11 +236,13 @@ export default async function Ravi() {
           <div className={`${styles.wrap} ${styles.heroGrid}`}>
             <div>
               <p className={styles.eyebrow}>Managing Partner · WFA Global Investments</p>
-              <h1 className={styles.heroName}>Ravi S. Bhagavatula, PhD, CFA</h1>
+              <h1 className={styles.heroName}>
+                <span className={styles.nb}>Ravi S. Bhagavatula,</span> <span className={styles.nb}>PhD, CFA</span>
+              </h1>
               <p className={styles.heroLead}>
                 Investor, builder and author working where quantitative finance, artificial intelligence and human
                 agency meet. Drawing on decades of institutional investment, risk management, model governance and scientific research,
-                he invests in and incubates technology ventures and explores a fundamental question: how can rapidly
+                he invests in, builds and incubates technology ventures, and explores a fundamental question: how can rapidly
                 evolving agentic AI systems expand human capability without diminishing human accountability?
               </p>
               <div className={styles.ctas}>
@@ -290,8 +292,8 @@ export default async function Ravi() {
                 </p>
                 <p>
                   As Managing Partner of WFA Global Investments, he manages alternative investments across public and
-                  private markets and incubates AI-enabled platforms, among them QuantFrame, KnowGence and SutraGrid. He
-                  also personally seed-funded ideaForge, now publicly listed, and remains a shareholder.
+                  private markets. He builds and incubates AI-enabled platforms, among them QuantFrame, KnowGence,
+                  MechInfer and SutraGrid. He also personally seed-funded ideaForge, now publicly listed, and remains a shareholder.
                 </p>
                 <p>
                   He coined the concept of Bounded Agency for AI Systems, a framework for defining where autonomous
@@ -306,7 +308,7 @@ export default async function Ravi() {
               <p className={styles.bioText}>
                 Ravi S. Bhagavatula, PhD, CFA, is Managing Partner of WFA Global Investments and a former
                 Senior Managing Director at UBS and AIG. A theoretical physicist by training, he invests across public
-                and private markets, incubates AI-enabled platforms including QuantFrame and KnowGence, and is the
+                and private markets, builds and incubates AI-enabled platforms including QuantFrame, KnowGence and MechInfer, and is the
                 author of <em>Bounded Agency: Who Is in Control in the Age of AI?</em>
               </p>
             </div>
@@ -347,14 +349,21 @@ export default async function Ravi() {
             <p className={styles.eyebrow}>Ventures and incubation</p>
             <h2 className={styles.h2}>Built and backed through WFA Global and more</h2>
             <p className={styles.sectionLead}>
-              WFA Global is a research-driven investment firm that invests in public and private markets and incubates
-              technology companies, with deep roots in the Indo-US corridor. A selection of its incubations, with more in
+              WFA Global is a research-driven investment firm that invests in public and private markets, builds
+              and incubates technology companies, and has deep roots in the Indo-US corridor. A selection of its incubations, with more in
               development:
             </p>
             <div className={styles.ventureGrid}>
               {ventures.map((v) => (
                 <article key={v.name} className={styles.venture}>
-                  <p className={styles.role}>{v.tag}</p>
+                  <p className={styles.role}>
+                    {v.tag.split(' · ').map((part, i) => (
+                      <span key={part}>
+                        {i > 0 && ' · '}
+                        <span className={styles.nb}>{part}</span>
+                      </span>
+                    ))}
+                  </p>
                   <h3 className={styles.ventureName}>{v.name}</h3>
                   <p className={styles.ventureText}>{v.text}</p>
                   {v.link && (

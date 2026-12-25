@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'WFA Global Investments',
-  description: 'WFA Global Investments is a privately held firm active in systematic investing, private markets and technology incubation.',
+  description: 'WFA Global Investments is a privately held firm active in systematic investing, private markets and building technology ventures.',
   icons: {
     icon: '/favicon.png',
     apple: '/favicon.png',
