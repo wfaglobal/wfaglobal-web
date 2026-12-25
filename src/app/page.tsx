@@ -11,7 +11,6 @@ export default function Home() {
       <main style={{ flex: 1 }}>
         <div className={styles.bodyWrap}>
           <h1 className={styles.heading}>Co-Creating the Future with Global Connectivity</h1>
-          <p className={styles.tagline}>Investing in ideas. Building for the future.</p>
           <div className={styles.bodyText}>
             <p>WFA Global Investments is a privately held firm active in systematic investing, private markets and building technology ventures.</p>
             <p>Our investment philosophy is anchored in three core pillars—<strong className={styles.nowrap}>Wisdom, Foresight, and Action</strong>. These principles guide how we identify, evaluate, and support opportunities across a rapidly evolving global investment landscape.</p>
@@ -24,7 +23,11 @@ export default function Home() {
             <blockquote className={styles.pullQuote}>
               <p>Through selective co-investments in frontier technologies and the application of systematic quantitative strategies—including AI, fintech, deeptech, quantum computing, cybersecurity, and sustainability—we aim to catalyze sustainable growth, build resilience, and generate long-term value across market cycles.</p>
             </blockquote>
-            <p>Technology should serve human wellbeing; accountability cannot be delegated to AI.</p>
+            <p className={styles.principle}>
+              <span>Technology should serve human wellbeing;</span>{' '}
+              <span>accountability cannot be delegated to AI.</span>
+            </p>
+            <p className={styles.closing}>Investing in ideas. Building for the future.</p>
           </div>
         </div>
         <HexGrid />
