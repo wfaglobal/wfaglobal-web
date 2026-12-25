@@ -2,7 +2,12 @@
 .navInner { display: flex; align-items: center; justify-content: center; padding: 1.5rem 3.5rem 0.85rem; flex-direction: column; }
 .logoBlock { display: flex; align-items: center; gap: 1.1rem; cursor: pointer; margin-bottom: 0.7rem; text-decoration: none; }
 .logoImg { object-fit: contain; flex-shrink: 0; }
-.logoName { font-size: 2.3rem; font-weight: 700; color: #fff; letter-spacing: 0.04em; line-height: 1; }
+/* Lockup as on the brand card: logo | WFA GLOBAL over spaced INVESTMENTS */
+.logoRule { width: 1px; align-self: stretch; margin: 0.35rem 0.15rem; background: rgba(255,255,255,0.55); }
+.logoName { display: flex; flex-direction: column; color: #fff; font-family: 'Source Serif 4', serif; line-height: 1; font-size: 2.55rem; }
+.logoMark { font-size: 1em; font-weight: 400; letter-spacing: 0.07em; margin-right: -0.07em; }
+/* INVESTMENTS at about half the height of WFA GLOBAL, its letters spread to the same width, as on the brand card */
+.logoSub { display: flex; justify-content: space-between; font-size: 0.5em; font-weight: 400; margin-top: 0.32em; color: rgba(255,255,255,0.92); }
 .navLinks { display: flex; list-style: none; justify-content: center; gap: 0; }
 .navLinks li a { display: flex; align-items: center; padding: 0.4rem 1.25rem; font-size: 0.85rem; color: rgba(255,255,255,0.65); text-decoration: none; letter-spacing: 0.04em; border-bottom: 3px solid transparent; transition: all 0.15s; }
 .navLinks li a:hover { color: #fff; }
@@ -13,7 +18,8 @@
 @media (max-width: 768px) {
   .navInner { flex-direction: row; justify-content: space-between; align-items: center; padding: 0.9rem 1.5rem; }
   .logoBlock { margin-bottom: 0; }
-  .logoName { font-size: 1.5rem; line-height: 1.15; max-width: 200px; white-space: normal; }
+  .logoName { font-size: 1.6rem; }
+  .logoRule { margin: 0.2rem 0.05rem; }
   .logoImg { width: 52px !important; height: 52px !important; }
   .navLinks { display: none; }
   .burger { display: flex; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 6px; }
@@ -30,6 +36,6 @@
 @media (max-width: 380px) {
   .navInner { padding: 0.9rem 1rem; }
   .logoBlock { gap: 0.75rem; }
-  .logoName { font-size: 1.3rem; }
+  .logoName { font-size: 1.4rem; }
   .logoImg { width: 44px !important; height: 44px !important; }
 }
