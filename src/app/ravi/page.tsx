@@ -375,11 +375,7 @@ export default async function Ravi() {
               ))}
             </div>
             <p className={styles.writeText}>
-              Ravi also personally seed-funded ideaForge, the Indian drone maker now publicly listed, and continues to
-              support its innovation as a shareholder.
-            </p>
-            <p className={styles.writeText}>
-              He has also seed-funded other companies and made several angel investments. He wrote about
+              Ravi has also seed-funded other companies and made several angel investments. He wrote about
               the thinking behind building an angel portfolio in{' '}
               <a
                 href="https://rpc.cfainstitute.org/blogs/enterprising-investor/2024/from-sandpiles-to-angel-investments"
