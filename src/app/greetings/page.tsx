@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import Link from 'next/link'
 import RetireAfterSeason from './RetireAfterSeason'
 import styles from './greetings.module.css'
@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 }
+
+// Tints the phone browser's own bars navy on this page
+export const viewport: Viewport = { themeColor: '#0b1a36' }
 
 export default function Greetings() {
   return (
