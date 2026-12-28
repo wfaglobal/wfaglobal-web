@@ -10,7 +10,7 @@
 .card {
   position: relative; margin: 0;
   /* As wide as fits under the header, keeping the card's shape */
-  width: min(680px, 100%, calc((100vh - var(--top, 0px) - 8vmin) * 1.3964));
+  width: min(884px, 100%, calc((100vh - var(--top, 0px) - 8vmin) * 1.3964));
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   /* Grows slowly out of the center, then shrinks back into it */
   transform: scale(0.12); transition: transform 2.6s cubic-bezier(0.25, 0.6, 0.3, 1);
