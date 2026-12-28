@@ -1,5 +1,8 @@
+/* On this page only, the whole browser background is navy, so no white shows above, below or on overscroll */
+:global(html):has(.page), :global(body):has(.page) { background: #0b1a36; }
+
 .page {
-  flex: 1; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  flex: 1; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center;
   padding: 6vmin 1.25rem 4rem; text-align: center;
   background: radial-gradient(ellipse at 50% 30%, #13294f 0%, #0b1a36 55%, #081429 100%);
 }
