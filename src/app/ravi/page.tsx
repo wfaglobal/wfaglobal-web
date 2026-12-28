@@ -276,7 +276,7 @@ export default async function Ravi() {
             <div className={styles.split}>
               <div className={styles.splitHead}>
                 <p className={styles.eyebrow}>Profile</p>
-                <h2 className={styles.h2}>From physics to markets to AI governance</h2>
+                <h2 className={styles.h2}>From physics to markets to governing AI risk</h2>
               </div>
               <div className={styles.splitBody}>
                 <p>
@@ -298,7 +298,7 @@ export default async function Ravi() {
                 <p>
                   He coined the concept of Bounded Agency for AI Systems, a framework for defining where autonomous
                   action may be permitted and where human responsibility must hold, and continues to develop it through
-                  three books, a series of research papers and his writing on Substack.
+                  books, a series of research papers and his writing on Substack.
                 </p>
               </div>
             </div>
