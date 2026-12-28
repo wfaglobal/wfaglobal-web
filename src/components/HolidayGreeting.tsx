@@ -31,16 +31,20 @@ export default function HolidayGreeting() {
       const h = document.querySelector('header')
       const hb = h ? Math.max(0, Math.round(h.getBoundingClientRect().bottom)) : 0
       setTop(hb)
-      // Center the card in the whole window, sizing it (down to 520px wide) so it clears the header;
-      // on screens too short for that, center it in the space below the header instead
+      // Center the card in the whole window when that keeps it close to full size; when centering would
+      // shrink it a lot (short windows), center it in the space below the header at the larger size
       const ratio = 1536 / 1100
       const vmin = Math.min(innerWidth, innerHeight) / 100
       // On phones the card takes 88% of the width, so it clearly floats with space on both sides
       const maxW = innerWidth < 600 ? innerWidth * 0.88 : innerWidth - 8 * vmin
-      const w = Math.min(680, maxW, (innerHeight - 2 * (hb + 16)) * ratio)
-      if (w >= Math.min(520, maxW)) {
-        setCardW(Math.floor(w))
-        setPadTop(Math.round((innerHeight - w / ratio) / 2 - hb))
+      const wCentered = Math.min(884, maxW, (innerHeight - 2 * (hb + 16)) * ratio)
+      const wBelow = Math.min(884, maxW, (innerHeight - hb - 32) * ratio)
+      if (wCentered >= 0.85 * wBelow) {
+        setCardW(Math.floor(wCentered))
+        setPadTop(Math.round((innerHeight - wCentered / ratio) / 2 - hb))
+      } else {
+        setCardW(Math.floor(wBelow))
+        setPadTop(undefined)
       }
       setPhase('enter')
     }, DELAY_MS)
