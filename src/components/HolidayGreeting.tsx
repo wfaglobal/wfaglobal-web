@@ -75,7 +75,7 @@ export default function HolidayGreeting() {
     >
       <figure className={styles.card} style={cardW ? { width: cardW } : undefined} role="dialog" aria-label="Season's greetings from WFA Global" onClick={(e) => e.stopPropagation()}>
         <img
-          src="/holiday/season-greetings-2027.jpg"
+          src="/holiday/season-greetings-2027-v2.jpg"
           width={1536}
           height={1100}
           alt="Season's Greetings from WFA Global Investments. Wishing you a wonderful holiday season and an inspiring 2027."

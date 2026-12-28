@@ -5,7 +5,7 @@ import styles from './greetings.module.css'
 
 const TITLE = 'Season’s Greetings from WFA Global Investments'
 const DESCRIPTION = 'Wishing you a wonderful holiday season and an inspiring 2027.'
-const SHARE_IMAGE = 'https://www.wfaglobal.com/holiday/season-greetings-2027-share.jpg'
+const SHARE_IMAGE = 'https://www.wfaglobal.com/holiday/season-greetings-2027-share-v2.jpg'
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -28,7 +28,7 @@ export default function Greetings() {
     <main className={styles.page}>
       <RetireAfterSeason />
       <img
-        src="/holiday/season-greetings-2027.jpg"
+        src="/holiday/season-greetings-2027-v2.jpg"
         width={1536}
         height={1100}
         alt="Season's Greetings from WFA Global Investments. Wishing you a wonderful holiday season and an inspiring 2027."
