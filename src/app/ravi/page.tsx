@@ -79,7 +79,7 @@ const ventures = [
   {
     name: 'SutraGrid',
     tag: 'Knowledge platform and publisher',
-    text: 'Ancient wisdom for managing action under uncertainty: ask the Bhagavad Gita a question, compose verse in classical metres, and read The Entrepreneur’s Journey, which SutraGrid publishes.',
+    text: 'Ancient wisdom for managing action under uncertainty: ask the Gita a question, compose verse in classical metres, and read The Entrepreneur’s Journey, which SutraGrid publishes.',
     link: 'https://sutragrid.ai',
     label: 'sutragrid.ai',
   },
@@ -123,7 +123,7 @@ const books = [
     w: 376,
     h: 564,
     alt: 'Cover of The Entrepreneur’s Journey by Ravi S. Bhagavatula',
-    text: 'Eighteen stages of responsible action, read through the Bhagavad Gita as a structural map and grounded in MAG7 and Global25 companies. Published by SutraGrid.',
+    text: 'Eighteen stages of responsible action, read through the Gita as a structural map and grounded in MAG7 and Global25 companies. Published by SutraGrid.',
     link: 'https://sutragrid.ai/books/entrepreneurs-journey',
   },
 ]
