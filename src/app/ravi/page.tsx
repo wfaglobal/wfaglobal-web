@@ -39,7 +39,7 @@ const career: { when: string; role: string; org: string; link?: string; text: st
     when: 'Today',
     role: 'Founder',
     org: 'QuantFrame, KnowGence, MechInfer, SutraGrid and other ventures',
-    text: 'Builds the companies WFA Global incubates: a wealth-technology platform, an AI-governance diagnostic, a knowledge platform grounded in the Bhagavad Gita, and more in development.',
+    text: 'Builds the companies WFA Global incubates: a wealth-technology platform, an AI-governance diagnostic, a mechanism-informed inference platform, a knowledge platform grounded in the Bhagavad Gita, and more in development.',
   },
   {
     when: 'Earlier',
