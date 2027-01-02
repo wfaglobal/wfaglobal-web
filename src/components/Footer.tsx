@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import styles from './Footer.module.css'
 import BackToTop from './BackToTop'
+import CurrentYear from './CurrentYear'
 
 export default function Footer() {
   const year = new Date().getFullYear()
@@ -18,7 +19,7 @@ export default function Footer() {
         </div>
         <div className={styles.fd}>
           <p className={styles.tagline}>Systematic Investing · Private Markets · Technology&nbsp;Incubation</p>
-          The content provided on this website is for informational purposes only and does not constitute investment advice, a solicitation, or a recommendation to buy or sell any securities. <span style={{ whiteSpace: "nowrap" }}>© {year} WFA Global®. All rights reserved.</span>
+          The content provided on this website is for informational purposes only and does not constitute investment advice, a solicitation, or a recommendation to buy or sell any securities. <span style={{ whiteSpace: "nowrap" }}>© <CurrentYear initial={year} /> WFA Global®. All rights reserved.</span>
         </div>
         <nav className={styles.fr}>
           <Link href="/">Home</Link>
